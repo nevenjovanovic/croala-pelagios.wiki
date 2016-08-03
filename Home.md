@@ -40,6 +40,8 @@ Note that here we are relying on existing ontologies: beside the [RDF Schema](ht
 
 ### Example of an annotation 2 (CITE object)
 
+The first annotation, shown above, serves as a bridge from a text passage in the edition to the analytical annotation (or comment) itself. A sample annotation is shown below. It says that it is an annotation whose purpose it is to identify (a place name usage); that it refers to the main annotation URN `urn:cite:croala:loci.2`; that it has three textual bodies. The first one identifies the commented word as a place name which refers to a place (this place has its own URN at the [Pleiades Project](http://pleiades.stoa.org/)); our mention of the place is located in time -- it is a reference to a specific place at a specific time -- using the [PeriodO](http://perio.do/) URN for the Rinascimento / Renaissance. Our place name is at the same time a topic -- the text says something about the place -- and the context allows the annotator to claim that this topic (a "propositional object" in the ECRM ontology) is a non-fiction subject. The place name is also a word, a "linguistic object"; as a word, it can be classified as a proper noun in the genitive case (the linguistic ontology used here is the General Ontology for Linguistic Description, [GOLD](http://linguistics-ontology.org/)). At the end of the annotation, its provenance is recorded by saying that it was created by a person with the ORCID identifier `0000-0002-9119-399X`, at the date and time `02/08/2016 01:16:42`. And just for our convenience, we add a label to make it clear that we are annotating the Latin word `Italia`.
+
 ```ttl
 
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -79,18 +81,26 @@ University of Zagreb, Faculty of Humanities and Social Sciences, Department of C
 
 * Neven Jovanović
 * Nina Čengić
+* Željka Salopek
 * Luka Špoljarić
+
 
 ## Annotating workflow
 
-See the [Annotating Workflow Guidelines](annotating-workflow-guidelines) page.
+The annotators will work in a spreadsheet, from which sheets will be exported as CSV files.
+
+For more details, see the [Annotating Workflow Guidelines](annotating-workflow-guidelines) page.
 
 ## Publishing workflow
 
-See the [Publishing Workflow Description](publishing-workflow-description) page.
+Each annotation will be recorded first as a row in a table; the CSV file will be transformed to RDF using Python's [rdflib](https://pypi.python.org/pypi/rdflib), to be interconnected with other Pelagios gazetteers according to the [Pelagios Guidelines](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). We will also add a VoID description of the collection.
+
+For more details, see the [Publishing Workflow Description](publishing-workflow-description) page.
 
 ## Useful links
 
 Theory, practice etc.
 
 See the [Links](links) page.
+
+We have also encountered some [interesting problems](interesting-problems).
