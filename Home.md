@@ -5,7 +5,7 @@ An index of place names in Croatian Latin texts
 
 The goal is to prepare a significant number of annotated index entries to the Croatian Latin texts collected in CroALa.
 
-A typical index entry consists of a name (with basic disambiguation information, if necessary, and a list of locations -- for example, "Roma, urbs: 123, 456, 789". Entries in our *index locorum* will be different in several aspects.
+A typical index entry consists of a name (with basic disambiguation information, if necessary), and a list of locations -- for example, "Roma, urbs: 123, 456, 789". Entries in our *index locorum* will be different in several aspects.
 
 1. They will contain very precise disambiguation information
 2. The information will identify a reference in a text as a place name, as a historical (temporal) entity, as a literary entity (fictional, non-fictional, or ambiguous; a literal or a figurative reference), as a linguistic entity (for example, a noun in the ablative case)
