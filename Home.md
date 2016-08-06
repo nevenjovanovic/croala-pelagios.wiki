@@ -97,6 +97,8 @@ Each annotation will be recorded first as a row in a table; the CSV file will be
 
 For more details, see the [Publishing Workflow Description](publishing-workflow-description) page.
 
+The scripts we are using are described in [scripts](Scripts).
+
 ## Useful links
 
 Theory, practice etc.
