@@ -89,7 +89,7 @@ University of Zagreb, Faculty of Humanities and Social Sciences, Department of C
 
 The annotators will work in a spreadsheet, from which sheets will be exported as CSV files.
 
-For more details, see the [Annotating Workflow Guidelines](annotating-workflow-guidelines) page.
+For more details, see the [Annotating Workflow Guidelines](Annotating-workflow-guidelines) page.
 
 ## Publishing workflow
 
