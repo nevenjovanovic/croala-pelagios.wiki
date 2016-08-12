@@ -1,6 +1,6 @@
 # XQuery and CTS
 
-The workflow will be described on the example of our pilot text, Ludovik Crijević Tubero's *Commentarii* de temporibus suis* as edited by Vladimir Rezar.
+The workflow will be described on the example of our pilot text, [Ludovik Crijević Tubero's *Commentarii de temporibus suis*](http://www.worldcat.org/title/komentari-o-mojem-vremenu/oclc/55698053) as edited by Vladimir Rezar.
 
 ## Produce an edition tokenized into paragraphs
 
@@ -81,9 +81,11 @@ A fragment from the resulting file:
 	
 ```
 
+In the `tubero-commentarii` database now there are 5,667 `placeName` elements to be reviewed and annotated.
+
 # Add the "loci" edition to the CTS database
 
-TBA
+From the `tubero-commentarii` database, we export the XML file, and place it in the `editions/XML` directory, as [tubero-commentarii-rezar-p-s-w-placename-n.xml](https://raw.githubusercontent.com/nevenjovanovic/croala-pelagios/master/editions/XML/tubero-commentarii-rezar-p-s-w-placename-n.xml).
 
 # Display context of a place name
 
