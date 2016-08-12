@@ -36,7 +36,7 @@ Versions 2 and 3 are produced for more contextual reference; the CTS scheme enab
 
 The editions are prepared with the help of several XQuery scripts (and some regex tweaks).  Once prepared, the editions may be processed by the CITE manager (citemgr); the resulting ttl file will be loaded locally into a Fuseki server and queried for CTS URNs of place names. We have also explored an alternative workflow, where the CTS URNs are produced and queried by XQuery scripts, using an inverted index intermediary database.
 
-For more detail, see the [XQuery and CTS](XQuery-CTS.md) page.
+For more detail, see the [XQuery and CTS](XQuery-CTS) page.
 
 ## 2. Prepare annotations
 
