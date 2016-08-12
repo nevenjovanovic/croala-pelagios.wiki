@@ -2,7 +2,7 @@
 
 ## Preparing for annotation
 
-We use CTS URNs to point at segments (passages etc.) of specific texts. The first step is to check whether a string found automatically -- from the index to the printed book -- is really a place name. If it is so, the `w` element at the CTS URN can be replaced with a `placeName` element. A special problem are the multi-word place names (such as "Alba Iulia" or "Aegaeum mare").
+We use CTS URNs to point at segments (passages etc.) of specific texts. The first step is to check whether a string found automatically -- from the index to the printed book -- is really a place name. If it is so, the `w` element at the CTS URN can be replaced with a `placeName` element. A special problem are the multi-word place names such as "Alba Iulia".
 
 ### Producing an edition tokenized into sentences and words
 
