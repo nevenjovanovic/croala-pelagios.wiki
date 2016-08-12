@@ -26,6 +26,16 @@ Three outcomes are possible: a simple, one-to-one correspondence of a word and a
 
 # Annotating place names
 
+The [list of CTS URNs](http://croala.ffzg.unizg.hr/basex/cp/list) shows which URNs of possible place names are available. The RESTXQ displaying the page is produced by [pelagios-list-urn.xq](https://raw.githubusercontent.com/nevenjovanovic/croala-pelagios/master/scripts/restxq/restxq/pelagios-list-urn.xq) script.
+
+From any CTS URN, for example from [urn:cts:croala:tubero.commentarii.croala-loci:body1.4.div4.p2.s1.placeName10](http://croala.ffzg.unizg.hr/basex/cts/urn:cts:croala:tubero.commentarii.croala-loci:body1.4.div4.p2.s1.placeName10), a passage containing the possible place name can be reached.
+
+## Phase 1: decide whether a word is a place name
+
+## Phase 2: produce a CITE object for a place name
+
+## Phase 3: identify the place name in space, time, and language
+
 ## From the Pelagios 3 Principles
 
 Source: [Pelagios 3 Google Doc](https://docs.google.com/document/d/14_cUJ7nNK__eFldeqsomgDpIhDjoDdpg0mUhbbT-fpM/edit).
