@@ -6,7 +6,7 @@ We use CTS URNs to point at segments (passages etc.) of specific texts. The firs
 
 ### Producing an edition tokenized into sentences and words
 
-This step can be done automatically, via a number of XQuery scripts.
+This step can be done automatically, via a number of XQuery scripts. TBA
 
 ### Checking whether found strings are really place names
 
@@ -14,7 +14,7 @@ To increase accuracy, the passage where a potential place name occurs should be 
 
 ### Displaying context of a place name
 
-The context for a place name is displayed by a RESTXQ script, as a web page.
+The context for a place name (the sentence in which it occurs) is displayed by a RESTXQ script, as a web page; for example, [urn:cts:croala:tubero.commentarii.croala-loci:body1.4.div4.p2.s1.placeName10](http://croala.ffzg.unizg.hr/basex/cts/urn:cts:croala:tubero.commentarii.croala-loci:body1.4.div4.p2.s1.placeName10).
 
 ### Updating the "loci" edition
 
@@ -31,6 +31,23 @@ The [list of CTS URNs](http://croala.ffzg.unizg.hr/basex/cp/list) shows which UR
 From any CTS URN, for example from [urn:cts:croala:tubero.commentarii.croala-loci:body1.4.div4.p2.s1.placeName10](http://croala.ffzg.unizg.hr/basex/cts/urn:cts:croala:tubero.commentarii.croala-loci:body1.4.div4.p2.s1.placeName10), a passage containing the possible place name can be reached.
 
 ## Phase 1: decide whether a word is a place name
+
+A [Google Spreadsheet](https://docs.google.com/spreadsheets/d/18gPOBCoZlY4vuQyXiQilUIvAQNuO74AP1_Y02WZ98oQ/edit?usp=sharing), produced by several XQueries, displays (1) ID of node in the `cp` database (used to order the entries in sequence); (2) the word which is a potential place name; (3) a Boolean field for deciding whether the word is a place name (1, `true`) or it is not (0); (4) the context of the word; (5) the CTS of the segment in the `loci` edition; (6) the CITE URN of the analysis.
+
+A sample, as CSV:
+
+```csv
+
+591,Colociensium,=TRUE(),Ludouicus Tubero Dalmata abbas Gregorio Fregepani Colociensium pontifici salutem dicit,urn:cts:croala:tubero.commentarii.croala-loci:front1.div1.opener1.s1.placeName7,urn:cite:croala:loci.591
+1480,Dalmatae,=TRUE(),Ludouici Tuberonis Dalmatae abbatis Commentariorum de temporibus suis liber primus,urn:cts:croala:tubero.commentarii.croala-loci:body1.1.head1.s1.placeName3,urn:cite:croala:loci.1480
+1648,Europae,=TRUE(),"Felicioribus ingeniis ad exequendam historiam materiam subiecturus, scribendique facultatem praebiturus, statui amicorum hortatu, quae temporibus meis memoratu digna euenere in hac maxime parte Europae, quam Pannonii et Turcae, eorumque accole ac finitimi incolunt, carptim assumpta literis mandare, quamquam aliarum quoque nationum res, ubicunque nos locus admonuerit, silentio non praetermittemus.",urn:cts:croala:tubero.commentarii.croala-loci:body1.1.div1.p1.s1.placeName24,urn:cite:croala:loci.1648
+1660,Pannonii,=TRUE(),"Felicioribus ingeniis ad exequendam historiam materiam subiecturus, scribendique facultatem praebiturus, statui amicorum hortatu, quae temporibus meis memoratu digna euenere in hac maxime parte Europae, quam Pannonii et Turcae, eorumque accole ac finitimi incolunt, carptim assumpta literis mandare, quamquam aliarum quoque nationum res, ubicunque nos locus admonuerit, silentio non praetermittemus.",urn:cts:croala:tubero.commentarii.croala-loci:body1.1.div1.p1.s1.placeName26,urn:cite:croala:loci.1660
+
+```
+
+**The task** of the annotator is to read the context, decide whether the word is a place name, and change the Boolean field value accordingly.
+
+Various ambiguities may arise.
 
 ## Phase 2: produce a CITE object for a place name
 
