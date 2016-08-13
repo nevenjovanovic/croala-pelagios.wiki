@@ -47,7 +47,13 @@ A sample, as CSV:
 
 **The task** of the annotator is to read the context, decide whether the word is a place name, and change the Boolean field value accordingly.
 
-Various ambiguities may arise.
+Various ambiguities may arise. A preliminary analysis suggests this scale:
+
+* 0: not a place name (name of an agent in the text)
+* 1: a place name
+* 2: a place name consisting of several words (should be changed in the edition)
+* 3: a metonymy clearly denoting place (persons for place)
+* 4: unclear, ambiguous (borderline metonymy)
 
 ## Phase 2: produce a CITE object for a place name
 
