@@ -77,7 +77,7 @@ The first annotation, shown above, serves as a bridge from a text passage in the
 
 ## The system
 
-Spreadsheets and helper indices that we are using for annotation are described in [System-description](System-description).
+Spreadsheets and helper indices that we are using for annotation are described on the page [System Description](System-description).
 
 ## The team
 
