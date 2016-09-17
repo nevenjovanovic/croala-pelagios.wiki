@@ -75,6 +75,10 @@ The first annotation, shown above, serves as a bridge from a text passage in the
 ## Sources
 [Croatiae auctores Latini (CroALa)](http://croala.ffzg.unizg.hr), a digital collection
 
+## The system
+
+Spreadsheets and helper indices that we are using for annotation are described in [System-description](System-description).
+
 ## The team
 
 University of Zagreb, Faculty of Humanities and Social Sciences, Department of Classical Philology:
