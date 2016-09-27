@@ -12,31 +12,9 @@ Also, much of the annotating work will be done in [Google Docs](https://www.goog
 
 We use CTS URNs to point at segments (passages etc.) of specific texts. The first step is to check whether a string found automatically -- from the index to the printed book -- is really a place name. If it is so, the `w` element at the CTS URN can be replaced with a `placeName` element. A special problem are the multi-word place names such as "Alba Iulia".
 
-### Producing an edition tokenized into sentences and words
-
-This step can be done automatically, via a number of XQuery scripts. TBA
-
-### Checking whether found strings are really place names
-
-To increase accuracy, the passage where a potential place name occurs should be read by a human annotator. We aid the annotator by displaying the sentence in which the place name occurs.
-
-### Displaying context of a place name
-
-The context for a place name (the sentence in which it occurs) is displayed by a RESTXQ script, as a web page; for example, [urn:cts:croala:tubero.commentarii.croala-loci:body1.4.div4.p2.s1.placeName10](http://croala.ffzg.unizg.hr/basex/cts/urn:cts:croala:tubero.commentarii.croala-loci:body1.4.div4.p2.s1.placeName10).
-
-### Updating the "loci" edition
-
-Three outcomes are possible: a simple, one-to-one correspondence of a word and a place name; a word which is not a place name; and a place name which actually consists of two (or more) words.
-
-### Adding the finished "loci" edition to the collection
-
-### Populating a Google Spreadsheet for annotation from the "loci" edition
+More technical information on manipulating the XML files for CTS compliance can be found in [Produce specialized CTS-compatible editions](Produce-specialized-CTS-editions).
 
 # Annotating place names
-
-The [list of CTS URNs](http://croala.ffzg.unizg.hr/basex/cp/list) shows which URNs of possible place names are available. The RESTXQ displaying the page is produced by [pelagios-list-urn.xq](https://raw.githubusercontent.com/nevenjovanovic/croala-pelagios/master/scripts/restxq/restxq/pelagios-list-urn.xq) script.
-
-From any CTS URN, for example from [urn:cts:croala:tubero.commentarii.croala-loci:body1.4.div4.p2.s1.placeName10](http://croala.ffzg.unizg.hr/basex/cts/urn:cts:croala:tubero.commentarii.croala-loci:body1.4.div4.p2.s1.placeName10), a passage containing the possible place name can be reached.
 
 ## Phase 1: decide whether a word is a place name
 
