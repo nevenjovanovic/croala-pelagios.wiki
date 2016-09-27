@@ -58,7 +58,7 @@ Then a new Google Sheet will be created, containing, for this phase, cases of `e
 * a CITE Object URN for the annotation
 * a CITE Body URN for the annotation content
 * a label (string, a word or words) identifying the place being referred to
-* a URI of the place; see [How to choose a place URI](Choose-place-URI)
+* a URI of the place
 
 Annotators will first check whether a place appears in existing annotations, using the [List of identified places](List-identified-places). If a place **has already been identified**, the existing CITE Body URN should replace the CITE Body URN in the record.
 
@@ -66,7 +66,7 @@ If a place **has not yet been identified**:
 
 + the existing CITE Body URN should be kept
 + a label for the place should be added
-+ a URI for the place should be added
++ a URI for the place should be added; see [How to choose a place URI](Choose-place-URI)
 
 If you are **not sure what to do** (it's OK not to be sure, and scholarly):
 
@@ -74,7 +74,7 @@ If you are **not sure what to do** (it's OK not to be sure, and scholarly):
 + instead of the label, the word `REVIEW` should be added
 + the cell for the URI should be left empty
 
-### Phase 2a: typology of places
+### Phase 2a: identify types of places
 
 For buildings; TBA.
 
