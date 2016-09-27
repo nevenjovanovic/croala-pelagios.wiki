@@ -18,7 +18,7 @@ More technical information on manipulating the XML files for CTS compliance can 
 
 ## Phase 1: decide whether a word is a place name
 
-A [Google Spreadsheet](https://docs.google.com/spreadsheets/d/18gPOBCoZlY4vuQyXiQilUIvAQNuO74AP1_Y02WZ98oQ/edit?usp=sharing), produced by several XQueries, displays (1) the word which is a potential place name; (2) value of the `estLocus` attribute, stating whether the word is a place name or not; (3) the context of the word; (5) the CTS of the segment in a `loci` edition.
+A Google Spreadsheet displays (1) the word which is a potential place name; (2) value of the `estLocus` attribute, stating whether the word is a place name or not; (3) the context of the word; (5) the CTS of the segment in a `loci` edition.
 
 See an example, for Marko Marulić's *Carmina*: [marulic-carmina-loci](https://docs.google.com/spreadsheets/d/1Q10zj3KurkSSxjumaThp2Cj9_xNyHQ0Bla1E7Eu8iPs/edit?usp=sharing).
 
