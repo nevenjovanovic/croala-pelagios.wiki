@@ -51,7 +51,7 @@ Because of various ambiguities which may be encountered in the texts, we will be
 
 The list annotated with `estlocus` references will be downloaded, timestamped, the annotator will be identified. The list will be reviewed, and the necessary changes made in the `loci` XML edition.
 
-Then a new Google Sheet will be created, containing, this time:
+Then a new Google Sheet will be created, containing, for this phase, cases of `estlocus1`, with the following information:
 
 * the word to be annotated
 * its context
@@ -74,9 +74,35 @@ If you are **not sure what to do** (it's OK not to be sure, and scholarly):
 + instead of the label, the word `REVIEW` should be added
 + the cell for the URI should be left empty
 
+### Phase 2a: typology of places
+
+For buildings; TBA.
+
 ## Phase 3: identify the period of the place reference
 
-TBA
+From the list annotated in Phase 2, a list for annotating periods of places will be produced (again as a Google Sheet). Its organization will be similar to the list of places:
+
+* the word to be annotated
+* its context
+* a CITE Object URN identifying the annotation
+* a CITE Body URN for the annotation content
+* a label (string, a word or words) identifying the period which is being referred to
+* a URI of the period; see [How to choose a period URI](Choose-period-URI)
+
+
+Annotators will first check whether a period appears in existing annotations, using the [List of identified periods](List-identified-periods). If a period **has already been identified**, the existing CITE Body URN should replace the CITE Body URN in the record.
+
+If a period **has not yet been identified**:
+
++ the existing CITE Body URN should be kept
++ a label for the place should be added
++ a URI for the place should be added (from [perio.do](http://perio.do/))
+
+If you are **not sure what to do** (it's OK not to be sure):
+
++ the existing CITE Body URN should be kept
++ instead of the label, the word `REVIEW` should be added
++ the cell for the URI should be left empty
 
 ## Phase 4: identify the fictional status of the place reference
 
