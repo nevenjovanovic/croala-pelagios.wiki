@@ -47,6 +47,8 @@ Because of various ambiguities which may be encountered in the texts, we will be
 * 3: an indirect reference which nevertheless clearly denotes a place (for example, a metonymy: persons for place -- *Transit ad Hispanos*, or an allusion or antonomasia -- *postquam Insubrum... peruenit ad urbem*)
 * 4: all unclear, ambiguous cases (e. g. toponymics or attributes denoting place of origin: *Hieronymi de Lucaris Spalatensis*, *Stymphalidas aues*, *Phlegreę pugnę*; or denotations of offices: *archiepiscopi Spalatensis*; or references to entities which are places and persons at the same time -- as often happens in Ovid's *Metamorphoses*: *In scopulos Chirona tibi fuge, nauita, uersum*)
 
+When the work is done, the annotations will be [post-processed by automated scripts](Post-processing-annotations) to prepare the next phase.
+
 ## Phase 2: produce a CITE object for a place name
 
 The list annotated with `estlocus` references will be downloaded, timestamped, the annotator will be identified. The list will be reviewed, and the necessary changes made in the `loci` XML edition.
