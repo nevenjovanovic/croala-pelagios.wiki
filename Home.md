@@ -86,8 +86,9 @@ University of Zagreb, Faculty of Humanities and Social Sciences, Department of C
 * Neven Jovanović
 * Nina Čengić
 * Željka Salopek
+* Alexander Simrell
 * Luka Špoljarić
-
+* Anamarija Žugić
 
 ## Annotating workflow
 

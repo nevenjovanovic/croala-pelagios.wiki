@@ -112,7 +112,27 @@ TBA
 
 ## Phase 5: identify the linguistic features of the place reference
 
+### Phase 5a: identify the lemma
+
+A place name, as a word occurring in the text, should be connected with its dictionary lemma. For this purpose we are using material from the [Perseus Lexical Inventory](https://sites.tufts.edu/perseusupdates/2014/03/21/announcing-the-perseus-lexical-inventory-an-open-linked-data-set/); the material is available in the [Github repository](https://github.com/PerseusDL/cite_collections) of the inventory.
+
+In the Perseus Inventory, each lemma is assigned a [CITE Object URN identifier](http://cite-architecture.github.io/citeurn/), in the form `urn:cite:perseus:latlexent.lex7232.1`. Our database instance republishes the short informative list of proper names, available in Perseus's [inventory_import.csv](https://github.com/PerseusDL/cite_collections/blob/master/latlexent/inventory_import.csv). CITE URNs may be accessed at our URLs of the type [croala.ffzg.unizg.hr/basex/cite/urn:cite:perseus:latlexent.lex7232.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:perseus:latlexent.lex7232.1).
+
+The same namespace also may be used to check whether a place name exists in the Perseus Lexical Inventory. In the address bar of your browser, just add the name you want to search for after the `basex/cite/` URL part: `croala.ffzg.unizg.hr/basex/cite/Roma`. You will find that, for example, there are entries for [Roma](http://croala.ffzg.unizg.hr/basex/cite/Roma), but not for [Spalatum](http://croala.ffzg.unizg.hr/basex/cite/Spalatum).
+
+### If there is a CITE URN for a lemma
+
 TBA
+
+### If lemma does not have a CITE URN
+
+TBA
+
+### Phase 5b: identify morphology
+
+Each combination of morphological features has its own CITE URN. They can be selected using the menu at out [Partes orationis page](http://croala.ffzg.unizg.hr/basex/static/citelatmorph.html) -- "drill down" the menu until you came to the CITE URN such as [urn:cite:croala:latmorph.morph.82.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:latmorph.morph.82.1), which you can copy and paste into the relevant cell in the spreadsheet.
+
+### Phase 5c: identify toponomastic features
 
 ## From the Pelagios 3 Principles
 
