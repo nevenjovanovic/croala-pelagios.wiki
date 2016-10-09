@@ -118,7 +118,7 @@ A place name, as a word occurring in the text, should be connected with its dict
 
 In the Perseus Inventory, each lemma is assigned a [CITE Object URN identifier](http://cite-architecture.github.io/citeurn/), in the form `urn:cite:perseus:latlexent.lex7232.1`. Our database instance republishes the short informative list of proper names, available in Perseus's [inventory_import.csv](https://github.com/PerseusDL/cite_collections/blob/master/latlexent/inventory_import.csv). CITE URNs may be accessed at our URLs of the type [croala.ffzg.unizg.hr/basex/cite/urn:cite:perseus:latlexent.lex7232.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:perseus:latlexent.lex7232.1).
 
-The same namespace also may be used to check whether a place name exists in the Perseus Lexical Inventory. In the address bar of your browser, just add the name you want to search for after the `basex/cite/` URL part: `croala.ffzg.unizg.hr/basex/cite/Roma`. You will find that, for example, there are entries for [Roma](http://croala.ffzg.unizg.hr/basex/cite/Roma), but not (yet) for [Spalatum](http://croala.ffzg.unizg.hr/basex/cite/Spalatum).
+The same namespace also may be used to check whether a place name exists in the Perseus Lexical Inventory, or in our CroALa Pelagios (CP) Lexical Inventory. In the address bar of your browser, just add the name you want to search for after the `basex/cite/` URL part: `croala.ffzg.unizg.hr/basex/cite/Roma`. You will find that, for example, there are entries for [Roma](http://croala.ffzg.unizg.hr/basex/cite/Roma), but not (yet) for [Spalatum](http://croala.ffzg.unizg.hr/basex/cite/Spalatum). URNs of entries from Perseus begin with `urn:cite:perseus:latlexent`, while entries from CP start with `urn:cite:croala:latlexent`.
 
 ### If there is a CITE URN for a lemma
 
@@ -126,7 +126,7 @@ Just copy the appropriate CITE URN from the results page and paste it in the req
 
 ### If lemma does not have a CITE URN
 
-There is [a catalog spreadsheet]() holding new lexical entries and their newly assigned CITE URNs (they are URNs for *lemmata*, that is, for canonical lexical forms, and not for the things, or places, signified by these words). The CITE URN of lexical entries should have the following form (`NUMBER` stands for any number):
+There is [a catalog spreadsheet](https://docs.google.com/spreadsheets/d/1JQlXarL8FInepzDdMH1Fehb9BUPVJ50NrbvIX4fMDX4/edit?usp=sharing) holding new lexical entries and their newly assigned CITE URNs (they are URNs for *lemmata*, that is, for canonical lexical forms, and not for the things, or places, signified by these words). The CITE URN of lexical entries should have the following form (`NUMBER` stands for any number):
 
 ```bash
 
@@ -150,9 +150,9 @@ A complete entry should look like this:
 
 To make clear that we are describing a *word*, and not a *thing*, always use phrases such as "Name of a city in...", "A personal name...".
 
-The spreadsheet will check automatically whether the URN you have assigned is unique.
+The spreadsheet will check automatically whether the URN you have assigned is unique, and report "Invalid content" if it is not. Then you should change the numeric part of the URN (before ".1").
 
-After entering the record and ensuring that the URN is unique, you copy the new CITE URN into the required field in your working spreadsheet.
+After entering the record and ensuring that the URN is unique, you may copy the new CITE URN into the required field in your working spreadsheet.
 
 #### Questions of orthography and derivation
 
@@ -162,7 +162,7 @@ Proper nouns derived from adjectives (*Adriaticum*, *Carnicum*) are considered s
 
 ### Phase 5b: identify morphology
 
-Each combination of morphological features has its own CITE URN. They can be selected using the menu at out [Partes orationis page](http://croala.ffzg.unizg.hr/basex/static/citelatmorph.html) -- "drill down" the menu until you came to the CITE URN such as [urn:cite:croala:latmorph.morph.82.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:latmorph.morph.82.1), which you can copy and paste into the relevant cell in the spreadsheet.
+Each combination of morphological features has its own CITE URN. They can be selected using the menu at our [Partes orationis page](http://croala.ffzg.unizg.hr/basex/static/citelatmorph.html) -- "drill down" the menu until you came to the CITE URN such as [urn:cite:croala:latmorph.morph.82.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:latmorph.morph.82.1), which you can copy and paste into the relevant cell in the spreadsheet.
 
 #### Questions
 
