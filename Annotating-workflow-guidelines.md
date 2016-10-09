@@ -118,48 +118,58 @@ A place name, as a word occurring in the text, should be connected with its dict
 
 In the Perseus Inventory, each lemma is assigned a [CITE Object URN identifier](http://cite-architecture.github.io/citeurn/), in the form `urn:cite:perseus:latlexent.lex7232.1`. Our database instance republishes the short informative list of proper names, available in Perseus's [inventory_import.csv](https://github.com/PerseusDL/cite_collections/blob/master/latlexent/inventory_import.csv). CITE URNs may be accessed at our URLs of the type [croala.ffzg.unizg.hr/basex/cite/urn:cite:perseus:latlexent.lex7232.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:perseus:latlexent.lex7232.1).
 
-The same namespace also may be used to check whether a place name exists in the Perseus Lexical Inventory. In the address bar of your browser, just add the name you want to search for after the `basex/cite/` URL part: `croala.ffzg.unizg.hr/basex/cite/Roma`. You will find that, for example, there are entries for [Roma](http://croala.ffzg.unizg.hr/basex/cite/Roma), but not for [Spalatum](http://croala.ffzg.unizg.hr/basex/cite/Spalatum).
+The same namespace also may be used to check whether a place name exists in the Perseus Lexical Inventory. In the address bar of your browser, just add the name you want to search for after the `basex/cite/` URL part: `croala.ffzg.unizg.hr/basex/cite/Roma`. You will find that, for example, there are entries for [Roma](http://croala.ffzg.unizg.hr/basex/cite/Roma), but not (yet) for [Spalatum](http://croala.ffzg.unizg.hr/basex/cite/Spalatum).
 
 ### If there is a CITE URN for a lemma
 
-TBA
+Just copy the appropriate CITE URN from the results page and paste it in the required field (spreadsheet cell) of your working spreadsheet.
 
 ### If lemma does not have a CITE URN
 
-TBA
+There is [a catalog spreadsheet]() holding new lexical entries and their newly assigned CITE URNs (they are URNs for *lemmata*, that is, for canonical lexical forms, and not for the things, or places, signified by these words). The CITE URN of lexical entries should have the following form (`NUMBER` stands for any number):
+
+```bash
+
+urn:cite:croala:latlexent.lexNUMBER.1
+
+```
+
+A concrete example:
+
+```
+
+urn:cite:croala:latlexent.lex3771.1
+
+```
+
+A complete entry should look like this:
+
+| URN | Latin lemma | Short description | URN created by | URN created on |
+| --- | ----- | ----------------- | -------- | ---------- |
+| urn:cite:croala:latlexent.lex4171.1 | Venetiae | Name of a city in Italy | orcid.org/0000-0002-9119-399X | 2016-09-27 |
+
+To make clear that we are describing a *word*, and not a *thing*, always use phrases such as "Name of a city in...", "A personal name...".
+
+The spreadsheet will check automatically whether the URN you have assigned is unique.
+
+After entering the record and ensuring that the URN is unique, you copy the new CITE URN into the required field in your working spreadsheet.
+
+#### Questions of orthography and derivation
+
+Orthographical variants do not count, but phonetic ones do. *Ymola* is the same as *Imola* and *Hungaria* is the same as *Vngaria*. But *Vianna* is not the same as *Vienna*, *Rhodus* is not the same as *Rhodos*. If in doubt, just create a new lexical entry.
+
+Proper nouns derived from adjectives (*Adriaticum*, *Carnicum*) are considered separate lexical entries. In the same way, adjectives derived from proper nouns (*Vissegradensis* and *Vissegradiensis*) need to be given separate lexical entries.
 
 ### Phase 5b: identify morphology
 
 Each combination of morphological features has its own CITE URN. They can be selected using the menu at out [Partes orationis page](http://croala.ffzg.unizg.hr/basex/static/citelatmorph.html) -- "drill down" the menu until you came to the CITE URN such as [urn:cite:croala:latmorph.morph.82.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:latmorph.morph.82.1), which you can copy and paste into the relevant cell in the spreadsheet.
 
+#### Questions
+
+TBA
+
 ### Phase 5c: identify toponomastic features
 
-## From the Pelagios 3 Principles
-
-Source: [Pelagios 3 Google Doc](https://docs.google.com/document/d/14_cUJ7nNK__eFldeqsomgDpIhDjoDdpg0mUhbbT-fpM/edit).
-
-1. Tag names but not categories:  
-e.g. Mount `Aetna`   (NOT  `Mount Aetna`)
-
-
-2. Don’t tag articles or prepositions UNLESS the toponym cannot be properly understood without it.  
-e.g. the `Brigantes`, OR  `al-Andaluz`, (NOT `the Brigantes`, al-`Andaluz`)
- 
-3. Don’t tag place references inserted by modern translators or editors, such as footnotes, clarifications or summary titles.
-
-
-4. Descriptive place names (including those containing prepositions or definite articles) are OK :
-e.g. `ad aras`, `the Stone Tower`
-
-
-5. Tag multiple parts of a single name as one place reference, but alternative names as multiple references:  
-e.g. `Segida also surnamed Augurina`, 
-       BUT `Troy`, also called `Ilion`.
-
-
-6. Ethnoi SHOULD be tagged where they are used as shorthand for the territory they occupy. They SHOULD NOT be tagged where they are being referred to as an agent in a narrative.  
-e.g. Beyond the River `Ister` are the `Marcomanni`
-BUT the Marcomanni crossed the `Ister`.
-
+TBA
 
 
