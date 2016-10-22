@@ -181,7 +181,7 @@ Morphological features are part of speech (most often: noun, adjective) and its 
 
 We have predefined all possible combination of features and assigned each one its own CITE URN.
 
-The combinations can be selected using the menu at the CroALa Pelagios [Partes orationis page](http://croala.ffzg.unizg.hr/basex/static/citelatmorph.html): "drill down" the menu (follow the arrows pointing to the right, make adequate choices) until you came to the CITE URN such as [urn:cite:croala:latmorph.morph.82.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:latmorph.morph.82.1). Use the icon beside the URN to copy it, and paste it into the relevant cell in the spreadsheet.
+The combinations can be selected using the menu at the CroALa Pelagios [Partes orationis page](http://croala.ffzg.unizg.hr/basex/static/citelatmorph.html): "drill down" the menu (follow the arrows pointing to the right, make adequate choices) until you come to a CITE URN such as [urn:cite:croala:latmorph.morph.82.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:latmorph.morph.82.1). Use the icon beside the URN to copy it, and paste it into the relevant cell in the spreadsheet.
 
 If there is a problem, report it to NJ.
 
