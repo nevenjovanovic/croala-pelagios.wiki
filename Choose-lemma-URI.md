@@ -10,4 +10,14 @@ The same URL may also be used to check whether a place name exists in the Perseu
 
 You will find that there are entries for [Roma](http://croala.ffzg.unizg.hr/basex/cite/Roma), but not (yet) for [Spalatum](http://croala.ffzg.unizg.hr/basex/cite/Spalatum). Your task will be to add entries which are missing.
 
-URNs of entries from Perseus begin with `urn:cite:perseus:latlexent`, while our, newly minted entrie start with `urn:cite:croala:latlexent`.
+URNs of entries from Perseus begin with `urn:cite:perseus:latlexent` (they are in the `perseus` namespace), while our, newly minted entries start with `urn:cite:croala:latlexent`.
+
+## Notes on technology
+
+The CSV source for Perseus Lexical Inventory is in [inventory_import.csv](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/inventory_import.csv). An XML database table (`cp-latlexent`) was created from it using the [create-cp-latlexent-from-perseus-csv-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/create-cp-latlexent-from-perseus-csv-server.xq) XQuery script.
+
+The XML source for our additions to the Lexical Inventory is in [cp-croala-latlexents.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/cp-croala-latlexents.xml). The database `cp-croala-latlexents` was created from this file using the [create-cp-croala-latlexents-server.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-croala-latlexents-server.bxs) BaseX script.
+
+A number of other scripts in the [cp-latlexent](https://github.com/nevenjovanovic/croala-pelagios/tree/master/scripts/xq/cp-latlexent) directory was used for experimenting and producing the initial version of our XML.
+
+An XQuery [check on uniqueness of CITE URNs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/croala-latlexents-check-unique.xq) should be rewritten as part of the [unit test suite](https://github.com/nevenjovanovic/croala-pelagios/tree/master/scripts/xq/testing).
