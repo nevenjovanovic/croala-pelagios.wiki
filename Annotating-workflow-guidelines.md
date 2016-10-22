@@ -112,21 +112,28 @@ TBA
 
 ## Phase 5: identify the linguistic features of the place reference
 
+Words signifying places have their linguistic dimension, which we want to annotate as well. Here are some short instructions, and detailed descriptions can be found in the following two chapters:
+
++ [Choose lemma URI](Choose-lemma-URI.md)
++ [Choose morphology URI](Choose-morphology-URI.md)
+
 ### Phase 5a: identify the lemma
 
-A place name, as a word occurring in the text, should be connected with its dictionary lemma. For this purpose we are using material from the [Perseus Lexical Inventory](https://sites.tufts.edu/perseusupdates/2014/03/21/announcing-the-perseus-lexical-inventory-an-open-linked-data-set/); the material is available in the [Github repository](https://github.com/PerseusDL/cite_collections) of the inventory.
+Decide what would be a dictionary entry for your Latin word. Then check whether the entry already has a CITE URN assigned. To find out, add the entry, or its first few letters, to the following URL address: `http://croala.ffzg.unizg.hr/basex/cite/`.
 
-In the Perseus Inventory, each lemma is assigned a [CITE Object URN identifier](http://cite-architecture.github.io/citeurn/), in the form `urn:cite:perseus:latlexent.lex7232.1`. Our database instance republishes the short informative list of proper names, available in Perseus's [inventory_import.csv](https://github.com/PerseusDL/cite_collections/blob/master/latlexent/inventory_import.csv). CITE URNs may be accessed at our URLs of the type [croala.ffzg.unizg.hr/basex/cite/urn:cite:perseus:latlexent.lex7232.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:perseus:latlexent.lex7232.1).
-
-The same namespace also may be used to check whether a place name exists in the Perseus Lexical Inventory, or in our CroALa Pelagios (CP) Lexical Inventory. In the address bar of your browser, just add the name you want to search for after the `basex/cite/` URL part: `croala.ffzg.unizg.hr/basex/cite/Roma`. You will find that, for example, there are entries for [Roma](http://croala.ffzg.unizg.hr/basex/cite/Roma), but not (yet) for [Spalatum](http://croala.ffzg.unizg.hr/basex/cite/Spalatum). URNs of entries from Perseus begin with `urn:cite:perseus:latlexent`, while entries from CP start with `urn:cite:croala:latlexent`.
+For example, if we need the CITE URN for "Romae" (whose lemma is *Roma*), we would use the URL [croala.ffzg.unizg.hr/basex/cite/Roma](http://croala.ffzg.unizg.hr/basex/cite/Roma), or even [croala.ffzg.unizg.hr/basex/cite/Rom](http://croala.ffzg.unizg.hr/basex/cite/Rom) (selecting the appropriate entry, if several were found).
 
 ### If there is a CITE URN for a lemma
 
-Just copy the appropriate CITE URN from the results page and paste it in the required field (spreadsheet cell) of your working spreadsheet.
+Just copy the appropriate CITE URN from the results page and paste it in the required field (spreadsheet cell) of your working spreadsheet. Selecting and copying can be done by clicking on the icon beside the URN.
 
 ### If lemma does not have a CITE URN
 
-There is [a catalog spreadsheet](https://docs.google.com/spreadsheets/d/1JQlXarL8FInepzDdMH1Fehb9BUPVJ50NrbvIX4fMDX4/edit?usp=sharing) holding new lexical entries and their newly assigned CITE URNs (they are URNs for *lemmata*, that is, for canonical lexical forms, and not for the things, or places, signified by these words). The CITE URN of lexical entries should have the following form (`NUMBER` stands for any number):
+If a word does not have a CITE URN lemma assigned, you have to create one.
+
+There is [a catalog spreadsheet](https://docs.google.com/spreadsheets/d/1JQlXarL8FInepzDdMH1Fehb9BUPVJ50NrbvIX4fMDX4/edit?usp=sharing) designed to hold new lexical entries and their newly assigned CITE URNs (that is, URNs for *lemmata*, for canonical lexical forms, and not for the things, or places, signified by these words).
+
+The CITE URN of lexical entries you will be creating should have the following form (`NUMBER` stands for any number):
 
 ```bash
 
@@ -142,27 +149,41 @@ urn:cite:croala:latlexent.lex3771.1
 
 ```
 
-A complete entry should look like this:
+So, a complete new entry should look like this:
 
-| URN | Latin lemma | Short description | URN created by | URN created on |
+| URN | Latin lemma | Short description | Created by | Created on |
 | --- | ----- | ----------------- | -------- | ---------- |
 | urn:cite:croala:latlexent.lex4171.1 | Venetiae | Name of a city in Italy | orcid.org/0000-0002-9119-399X | 2016-09-27 |
 
-To make clear that we are describing a *word*, and not a *thing*, always use phrases such as "Name of a city in...", "A personal name...".
+Again, to make clear that we are describing a *word*, and not a *thing*, always use phrases such as "Name of a city in...", "A personal name...".
 
-The spreadsheet will check automatically whether the URN you have assigned is unique, and report "Invalid content" if it is not. Then you should change the numeric part of the URN (before ".1").
+The spreadsheet is designed to automatically check whether the URN you have assigned is unique, and report "Invalid content" if it is not. Then you should change the numeric part of the URN (before ".1").
 
-After entering the record and ensuring that the URN is unique, you may copy the new CITE URN into the required field in your working spreadsheet.
+The "Created on" field will be filled in automatically after you add your ORCID identifier to the previous field.
+
+Having entered the record and ensured that the URN is unique, you may copy the new CITE URN into the required field in your working spreadsheet.
 
 #### Questions of orthography and derivation
 
-Orthographical variants do not count, but phonetic ones do. *Ymola* is the same as *Imola* and *Hungaria* is the same as *Vngaria*. But *Vianna* is not the same as *Vienna*, *Rhodus* is not the same as *Rhodos*. If in doubt, just create a new lexical entry.
+What to do when our form differs only slightly from the one already in the dictionary?
 
-Proper nouns derived from adjectives (*Adriaticum*, *Carnicum*) are considered separate lexical entries. In the same way, adjectives derived from proper nouns (*Vissegradensis* and *Vissegradiensis*) need to be given separate lexical entries.
+Orthographical variants do not count, but phonetic ones do. *Ymola* is the same as *Imola* and *Hungaria* is the same as *Vngaria*; we can assume that these words were pronounced in the same way (in the period when they were written down). Differences in sound require a new CITE URN entry: *Vianna* is not the same as *Vienna*, *Rhodus* is not the same as *Rhodos*.
 
-### Phase 5b: identify morphology
+If in doubt, just create a new lexical entry.
 
-Each combination of morphological features has its own CITE URN. They can be selected using the menu at our [Partes orationis page](http://croala.ffzg.unizg.hr/basex/static/citelatmorph.html) -- "drill down" the menu until you came to the CITE URN such as [urn:cite:croala:latmorph.morph.82.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:latmorph.morph.82.1), which you can copy and paste into the relevant cell in the spreadsheet.
+Proper nouns derived from adjectives (*Adriaticum*, *Carnicum*) are considered separate lexical entries. In the same way, adjectives derived from proper nouns (*Vissegradensis* and *Vissegradiensis*) should be given separate lexical entries.
+
+### Phase 5b: identify morphological features
+
+After adding the CITE URN for lemma, you should add another URN for morphological features of the word.
+
+Morphological features are part of speech (most often: noun, adjective) and its relevant categories -- in the case of noun and adjective forms: number, gender, case (and degree for adjectives).
+
+We have predefined all possible combination of features and assigned each one its own CITE URN.
+
+The combinations can be selected using the menu at the CroALa Pelagios [Partes orationis page](http://croala.ffzg.unizg.hr/basex/static/citelatmorph.html): "drill down" the menu (follow the arrows pointing to the right, make adequate choices) until you came to the CITE URN such as [urn:cite:croala:latmorph.morph.82.1](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:latmorph.morph.82.1). Use the icon beside the URN to copy it, and paste it into the relevant cell in the spreadsheet.
+
+If there is a problem, report it to NJ.
 
 #### Questions
 
