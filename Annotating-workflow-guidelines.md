@@ -114,8 +114,8 @@ TBA
 
 Words signifying places have their linguistic dimension, which we want to annotate as well. Here are some short instructions, and detailed descriptions can be found in the following two chapters:
 
-+ [Choose lemma URI](Choose-lemma-URI.md)
-+ [Choose morphology URI](Choose-morphology-URI.md)
++ [Choose lemma URI](Choose-lemma-URI)
++ [Choose morphology URI](Choose-morphology-URI)
 
 ### Phase 5a: identify the lemma
 
