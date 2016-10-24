@@ -87,6 +87,10 @@ General reports are described here:
 + [List identified morphological features](List-identified-morphology)
 + List identified rhetorical features
 
+### Updating procedures
+
++ [Updating workflow](Updating-workflow)
+
 ## The team
 
 University of Zagreb, Faculty of Humanities and Social Sciences, Department of Classical Philology:
