@@ -79,6 +79,14 @@ The first annotation, shown above, serves as a bridge from a text passage in the
 
 Spreadsheets and helper indices that we are using for annotation are described on the page [System Description](System-description).
 
+General reports are described here:
+
++ [List identified places](List-identified-places)
++ [List identified periods](List-identified-periods)
++ [List identified lemmas](List-identified-lemmas)
++ [List identified morphological features](List-identified-morphology)
++ List identified rhetorical features
+
 ## The team
 
 University of Zagreb, Faculty of Humanities and Social Sciences, Department of Classical Philology:
