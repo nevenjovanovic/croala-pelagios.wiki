@@ -2,7 +2,7 @@
 
 **Objective**: prepare a report listing all CITE URN lemmas connected with CITE URN annotations. List the CITE URN, lemma, short description, number of CITE annotations connected. Make the number a link to all connected CITE URN annotations.
 
-+ **URL**: `croala.ffzg.unizg.hr/basex/cp-lemmata`
++ **URL**: `croala.ffzg.unizg.hr/basex/cp/lemmata`
 + **DB**: `cp-cite-lemmata`; **calls DBs**: `cp-2-texts`, `cp-latlexents`
 + **XQuery to produce the db**: [cp-create-cite-lemmata.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/cp-create-cite-lemmata.xq) (prototype, for Modruški, create from CSV); [cp-create-cite-lemmata-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/cp-create-cite-lemmata-server.xq) (for server, create from XML); additional entries added by [add-croala-to-cp-latlexents-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/add-croala-to-cp-latlexents-server.xq)
 + **XQuery to test the db**: does it point towards the right information? [cite-lemma-get-context-and-lemma.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/cite-lemma-get-context-and-lemma.xq)
