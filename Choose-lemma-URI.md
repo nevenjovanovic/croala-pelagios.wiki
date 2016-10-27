@@ -12,6 +12,24 @@ You will find that there are entries for [Roma](http://croala.ffzg.unizg.hr/base
 
 URNs of entries from Perseus begin with `urn:cite:perseus:latlexent` (they are in the `perseus` namespace), while our, newly minted entries start with `urn:cite:croala:latlexent`.
 
+## What if something is not right with the Perseus Latin Lexical Inventory entry?
+
+Because Perseus Latin Lexical Inventory is still in its prototype phase, it is quite possible that you will be surprised by content of an entry. Most often, the short definition will be missing or incomplete or inadequate.
+
+Here we have a chance to help Perseus correct such entries. This is also the reason we have in the [csv](https://github.com/nevenjovanovic/croala-pelagios/tree/master/csv) directory of our project a copy of the main Perseus lexical inventory file -- the [inventory_import.csv](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/inventory_import.csv).
+
+To propose corrections, we will be using Github's excellent system for managing [issues](https://guides.github.com/features/issues/) (and [pull requests](https://guides.github.com/activities/forking/#making-a-pull-request) and [forks](https://guides.github.com/activities/forking/), but annotators do not have to bother with that part).
+
+Here are the steps you should take if you want to propose a correction to the lexical inventory.
+
+1. Have a Github account (or [open one](https://github.com/)); sign in
+2. Go to the ["issues" section of our croala-pelagios project](https://github.com/nevenjovanovic/croala-pelagios/issues)
+3. Open a new issue; describe what should be fixed; [exempla docent](https://github.com/nevenjovanovic/croala-pelagios/issues/4)
+4. That's it!
+5. You can add the existing CITE URN to your annotation (for example, `urn:cite:perseus:latlexent.lex8.1` for "ababus"); now you know that the entry in the Lexical Inventory will be corrected.
+
+The same procedure can be applied to *any* mistake you find in project files, scripts, and documents -- you can open an issue on anything you find necessary!
+
 ## Notes on technology
 
 The CSV source for Perseus Lexical Inventory is in [inventory_import.csv](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/inventory_import.csv). An XML database table (`cp-latlexent`) was created from it using the [create-cp-latlexent-from-perseus-csv-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/create-cp-latlexent-from-perseus-csv-server.xq) XQuery script.
