@@ -4,6 +4,16 @@
 
 ## Locally
 
+### Update the lemma annotation db
+
+1. Pull xlsx files from Google Drive, convert to csv (using the Bash script [convert-xlsx.sh]()
+2. Rebuild databases (texts, cts urns indexes, lexical inventory, lemma annotations)
+3. Add new entries to CroALa lexical inventory
+  3. Pull xlsx from Google Drive, convert to csv
+  4. Add new entries to the XML, replace XML in the database
+4. Add new entries to the lemmatizing annotations database
+5. Test everything
+
 ## On the development server
 
 1. Git pull repository
