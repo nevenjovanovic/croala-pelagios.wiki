@@ -32,9 +32,9 @@ The same procedure can be applied to *any* mistake you find in project files, sc
 
 ## Notes on technology
 
-The CSV source for Perseus Lexical Inventory is in [inventory_import.csv](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/inventory_import.csv). An XML database table (`cp-latlexent`) was created from it using the [create-cp-latlexent-from-perseus-csv-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/create-cp-latlexent-from-perseus-csv-server.xq) XQuery script.
+The CSV source for Perseus Lexical Inventory is in [inventory_import.csv](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/inventory_import.csv). The XML source for our additions to the Lexical Inventory is in [cp-croala-latlexents.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/cp-croala-latlexents.xml). 
 
-The XML source for our additions to the Lexical Inventory is in [cp-croala-latlexents.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/cp-croala-latlexents.xml). The database `cp-croala-latlexents` was created from this file using the [create-cp-croala-latlexents-server.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-croala-latlexents-server.bxs) BaseX script.
+The two files were used to create the `cp-latlexents` database. It was created by the [create-cp-latlexent-from-perseus-csv-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/create-cp-latlexent-from-perseus-csv-server.xq) XQuery script.
 
 A number of other scripts in the [cp-latlexent](https://github.com/nevenjovanovic/croala-pelagios/tree/master/scripts/xq/cp-latlexent) directory was used for experimenting and producing the initial version of our XML.
 
