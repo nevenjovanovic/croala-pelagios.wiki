@@ -95,12 +95,12 @@ General reports are described here:
 
 University of Zagreb, Faculty of Humanities and Social Sciences, Department of Classical Philology:
 
-* Neven Jovanović
-* Nina Čengić
-* Željka Salopek
-* Alexander Simrell
+* [Neven Jovanović](https://orcid.org/0000-0002-9119-399X)
+* [Nina Čengić](https://orcid.org/0000-0002-0438-6049)
+* [Željka Salopek](https://orcid.org/0000-0003-1457-7081)
+* [Alexander Simrell](https://orcid.org/0000-0001-5515-6545)
 * Luka Špoljarić
-* Anamarija Žugić
+* [Anamarija Žugić](https://orcid.org/0000-0002-2135-6343)
 
 ## Annotating workflow
 
