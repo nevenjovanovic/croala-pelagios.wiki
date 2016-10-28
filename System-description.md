@@ -66,13 +66,57 @@ All indices can be consulted as sortable tables; they are populated from spreads
 
 ### Index of CTS URNs
 
++ **DB name**: `cp-cts-urns`
++ **Structure**: top element `list`, contains elements `w`:
+  + **@xml:id**: node-id number in the BaseX database
+  + **@n**: the CTS URN of node in the edition
+  + **@aex**: the CTS URN of the [analytical exemplar](http://cite-architecture.github.io/citemgr/specs/citeMgr/textAnalyzer/TextAnalyzer.html) of the edition
+  + **text() node**: the word being commented on (for reasons of control)
+  
 ### Index of CITE URNs
+
++ **DB name**: `cp-cite-urns`
++ **Structure**: top element `list`, contains elements `w`:
+  + **@n**: the CTS URN of node in the edition
+  + **@citeurn**: the CITE URN of annotation
+  + **@citeaex**: the CTS URN of the [analytical exemplar](http://cite-architecture.github.io/citemgr/specs/citeMgr/textAnalyzer/TextAnalyzer.html) of the edition (this one, or the `@aex` in the database above, is probably redundant)
+  + **text() node**: the word being commented on (for reasons of control)
+
 
 ### Index of places
 
++ **DB name**: `cp-loci`
+
 ### Index of periods
+
++ **DB name**: `cp-aetates`
 
 ### Index of fictional statuses
 
-### Index of grammatical categories
+### Indices of grammatical categories
+
++ **DB name**: `cp-latlexents`; holds lemma entries and short definitions for Latin words in the collection (and others)
++ **Structure**: `csv / record / entry`; there are two files in the db, one from the Perseus Lexical Inventory, another from CroALa
++ **Entries**:
+    + CITE URN of the record
+    + lemma
+	+ short definition
+	+ status (*proposed, review*)
+	+ redirect
+	+ created by
+	+ reviewed by
+    + date created
+	+ date reviewed
+
++ **DB name**: `cp-latmorph`; holds codes and descriptions of morphological features of Latin words (mostly nominal forms)
++ **Structure**: `csv / record / entry`
++ **Entries**:
+    + CITE URN of the feature combination (for example, "noun, singular, feminine, accusative")
+    + morphology code according to the [Perseus / Arethusa tagset](https://github.com/PerseusDL/treebank_data/blob/master/v2.1/Latin/TAGSET.txt)
+	+ Latin description of the feature combination (for example, "nomen, singularis, femininum, accusativus")
+
+
++ **DB name**: `cp-cite-lemmata`; holds lemmatizing annotations of individual segments (words) in our editions
+
++ **DB name**: `cp-cite-morphs`; holds morphological annotations of individual segments (words) in our editions
 
