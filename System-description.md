@@ -67,6 +67,7 @@ All indices can be consulted as sortable tables; they are populated from spreads
 ### Index of CTS URNs
 
 + **DB name**: `cp-cts-urns`
++ **Create on server with script**: [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs); calls script [cp-cts-index-placename-into-db.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-cts-index-placename-into-db.xq)
 + **Structure**: top element `list`, contains elements `w`:
   + **@xml:id**: node-id number in the BaseX database
   + **@n**: the CTS URN of node in the edition
@@ -76,6 +77,7 @@ All indices can be consulted as sortable tables; they are populated from spreads
 ### Index of CITE URNs
 
 + **DB name**: `cp-cite-urns`
++ **Create on server with script**: [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs)
 + **Structure**: top element `list`, contains elements `w`:
   + **@n**: the CTS URN of node in the edition
   + **@citeurn**: the CITE URN of annotation
@@ -96,6 +98,7 @@ All indices can be consulted as sortable tables; they are populated from spreads
 ### Indices of grammatical categories
 
 + **DB name**: `cp-latlexents`; holds lemma entries and short definitions for Latin words in the collection (and others)
++ **Create on server with script**:  [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs); calls [create-cp-latlexent-from-perseus-csv-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/create-cp-latlexent-from-perseus-csv-server.xq) and [add-croala-to-cp-latlexents-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/add-croala-to-cp-latlexents-server.xq)
 + **Structure**: `csv / record / entry`; there are two files in the db, one from the Perseus Lexical Inventory, another from CroALa
 + **Entries**:
     + CITE URN of the record
@@ -109,6 +112,8 @@ All indices can be consulted as sortable tables; they are populated from spreads
 	+ date reviewed
 
 + **DB name**: `cp-latmorph`; holds codes and descriptions of morphological features of Latin words (mostly nominal forms)
++ **Create from XML**: latmorph.xml
++ **Create on server with script**:  [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs)
 + **Structure**: `csv / record / entry`
 + **Entries**:
     + CITE URN of the feature combination (for example, "noun, singular, feminine, accusative")
@@ -117,6 +122,11 @@ All indices can be consulted as sortable tables; they are populated from spreads
 
 
 + **DB name**: `cp-cite-lemmata`; holds lemmatizing annotations of individual segments (words) in our editions
++ **Create from XML**: cite-lemmata.xml
++ **Create on server with script**: [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs)
 
 + **DB name**: `cp-cite-morphs`; holds morphological annotations of individual segments (words) in our editions
++ **Create from XML**: cp-morphs-annotations.xml
++ **Create on server with script**:  [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs)
+
 
