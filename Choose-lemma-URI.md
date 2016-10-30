@@ -30,6 +30,15 @@ Here are the steps you should take if you want to propose a correction to the le
 
 The same procedure can be applied to *any* mistake you find in project files, scripts, and documents -- you can open an issue on anything you find necessary!
 
+## Lemma selection FAQ
+
+1. **Q**: What to do if there is a lemma URN at [croala.ffzg.unizg.hr/basex/cite](http://croala.ffzg.unizg.hr/basex/cite), but the lemma has no short definition (*Tyrius, Samnites, Hesperides*), or the definition is inadequate (*Armenia*: "an epithet of the emperor Marcus Aurelius")?
+   + *A*: Please follow the procedure to open an issue in our Github repository, as outlined [above](https://github.com/nevenjovanovic/croala-pelagios/wiki/Choose-lemma-URI#what-if-something-is-not-right-with-the-perseus-latin-lexical-inventory-entry).  Basically: get a Github account, [open an issue](https://github.com/nevenjovanovic/croala-pelagios/issues), propose a fix (the correct short definition), and it be applied to our source files. Then we will send our corrections to the [Perseus Lexical Inventory](https://github.com/PerseusDL/cite_collections) and make the world a better place.
+2. *Q*: How do we morphologically describe nouns and adjectives which are pluralia tantum? *Turcae* can be described as *nomen pluralis masculinum nominativus*, but what about *Hispani, -orum* m?
+   + *A*: If I understand the question correctly, the problem is that the adjective has been substantivated. But in that case it should have been treated and described as a noun, and it should have gotten its own lemma too! Anyway, its morphological features are still: plural and masculine.
+3. *Q*: If another annotator has already assigned a CITE URN to a lemma, should we use it in our annotations?
+   + *A*: Definitely.
+
 ## Notes on technology
 
 The CSV source for Perseus Lexical Inventory is in [inventory_import.csv](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/inventory_import.csv). The XML source for our additions to the Lexical Inventory is in [cp-croala-latlexents.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/cp-croala-latlexents.xml). 
