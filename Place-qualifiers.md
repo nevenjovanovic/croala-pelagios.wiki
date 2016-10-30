@@ -24,9 +24,13 @@ Diagram of the situation:
 
 ## Words which are partial references
 
-Diagram of the situation:
+Simple diagram of the situation (taking into account just the place and period identifications):
 
-![Diagram of Albam Longam](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cite-pelagios.png)
+![Diagram of Albam Longam, simple](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cite-pelagios-partial-simple.png)
+
+A more complex situation, with place, period, lemmas and morphology:
+
+![Diagram of Albam Longam, complex](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cite-pelagios.png)
 
 Words marked as **2** (*Alba* in *Alba Longa* or *Alba Regia*, *Italiae* in *urbes Italiae*) have to be connected with other parts of their phrase -- their CITE URN annotations must point to the same CITE URN place and CITE URN period annotations (while each part of the phrase receives a separate CITE lemma and morphological annotation).
 
