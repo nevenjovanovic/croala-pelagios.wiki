@@ -24,6 +24,8 @@ Diagram of the situation:
 
 ## Words which are partial references
 
+Words marked as **2** (*Alba* in *Alba Longa* or *Alba Regia*, *Italiae* in *urbes Italiae*) have to be connected with other parts of their phrase -- their CITE URN annotations must point to the same CITE URN place and CITE URN period annotations (while each part of the phrase receives a separate CITE lemma and morphological annotation).
+
 Simple diagram of the situation (taking into account just the place and period identifications):
 
 ![Diagram of Albam Longam, simple](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cite-pelagios-partial-simple.png)
@@ -32,9 +34,7 @@ A more complex situation, with place, period, lemmas and morphology:
 
 ![Diagram of Albam Longam, complex](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cite-pelagios.png)
 
-Words marked as **2** (*Alba* in *Alba Longa* or *Alba Regia*, *Italiae* in *urbes Italiae*) have to be connected with other parts of their phrase -- their CITE URN annotations must point to the same CITE URN place and CITE URN period annotations (while each part of the phrase receives a separate CITE lemma and morphological annotation).
-
-This is achieved using a special page which lists each word from the sentence (or verse) alongside with their CTS URNs.
+Annotating of partial references is done with the support of a special CroALa Pelagios page which lists each word from the sentence (or verse) alongside with their CTS URNs.
 
 The workflow:
 
