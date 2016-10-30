@@ -38,14 +38,18 @@ The same procedure can be applied to *any* mistake you find in project files, sc
    + **A**: If I understand the question correctly, the problem is that the adjective has been substantivated. But in that case it should have been treated and described as a noun, and it should have gotten its own lemma too! Anyway, its morphological features are still: plural and masculine.
 3. **Q**: If another annotator has already assigned a CITE URN to a lemma, should we use it in our annotations?
    + **A**: Definitely.
+4. **Q**: What to do if I disagree with a previous annotator's interpretation (lemma assignation)?
+   + **A**: [Open an issue in our Github repository](#what-if-something-is-not-right-with-the-perseus-latin-lexical-inventory-entry) and give your reasons for disagreement. This is actually scholarship, and it's great!
 
 ## Notes on technology
+
+See also the [system description](System-description).
 
 The CSV source for Perseus Lexical Inventory is in [inventory_import.csv](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/inventory_import.csv). The XML source for our additions to the Lexical Inventory is in [cp-croala-latlexents.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/cp-croala-latlexents.xml). 
 
 The two files were used to create the `cp-latlexents` database. It was created by the [create-cp-latlexent-from-perseus-csv-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/create-cp-latlexent-from-perseus-csv-server.xq) and the [add-croala-to-cp-latlexents-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/add-croala-to-cp-latlexents-server.xq) XQuery scripts.
 
-These XQUeries, together with some others (for the morphology database) are run by the [create-cp-latlexent-server.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-latlexent-server.bxs) BaseX script.
+These XQueries, together with some others (for the morphology database) are run by the [create-cp-latlexent-server.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-latlexent-server.bxs) BaseX script.
 
 A number of other scripts in the [cp-latlexent](https://github.com/nevenjovanovic/croala-pelagios/tree/master/scripts/xq/cp-latlexent) directory was used for experimenting and producing the initial version of our XML.
 
