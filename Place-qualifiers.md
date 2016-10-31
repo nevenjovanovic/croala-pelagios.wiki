@@ -57,6 +57,10 @@ Nota | Verbum | Pars | Descriptio
 
 In this way, while two text segments *Alba* and *Longa* have been assigned only one CITE URN for place identification (`urn:cite:croala:locusent.loc5656.1`, through the *Alba Longa* lexical entity), the text segment *Asiae* has **two** place identifier annotations pointing towards it -- one via the *urbes Asiae* (`urn:cite:croala:locusent.loc2233.1`), another via the word itself (`urn:cite:croala:locusent.loc4240.1`). A query can be written saying "show me all place identifier annotations which point towards this particular CTS URN at any level" (directly or indirectly).
 
+Again, we illustrate this with the diagram of "urbes Asiae" identified as things.
+
+![Urbes Asiae as parts of a thing, with topographical annotation](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cite-pelagios-partwhole-4-nested-things.png)
+
 The approach enables us to annotate the *less widely established* composite place references. "Maritima Dalmatia" and "Scythia Asiatica" are technical terms in the context of Ludovik Crijević Tubero's *Commentarii* -- they occur repeatedly and the author treats them as self-explanatory. While one CITE URN identification will be connected with "Dalmatia" or "Scythia", another, referring to certain *parts* of these topographical things, will be connected with "maritima Dalmatia" and "Scythia Asiatica" as lexical entities (in the case of "Asiatica", we can even imagine the *third* CITE URN, pointing towards the thing Asia).
 
 ### Discussion
