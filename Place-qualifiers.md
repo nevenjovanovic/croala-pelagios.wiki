@@ -71,38 +71,22 @@ What has to be identified by our annotation is *the subject represented* by the 
 
 Finally, what are these exercises good for? The laborious process of annotating will eventually, when the toil is over, enable us to take a step back and ask of our texts questions as: *what does Italy consist of for Nikola Modruški in his funeral speech for Pietro Riario, and what does it consist of for Ludovik Crijević Tubero in his historiography*? *what is the landscape of hell made of for Jakov Bunić*? As a literary scholar, I consider such questions interesting.
 
-## Words with multiple references
+## Part-whole relations in multiword phrases
 
-Examples of multiple references:
+Examples of part-whole relations:
 
 + **Nouae Vrbis arx** refers to the citadel and to the place *Nova Urbs*
 + **Auerni ad amnes** refers to the rivers of Hades and to Hades itself
 + **maritima Dalmatia** refers to the whole region and to its coastal part (similar: *Dalmatiae regio*, referring to a particular region of Dalmatia)
 + **Istriae et Dalmatiae maritimae urbes**: refers to Istria, to Dalmatia, and to their cities (four references in all)
 
-Diagram of the situation:
-
-![Diagram of Averni ad amnes: Averni has multiple references](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cite-pelagios-multiple-references.png)
 
 ### Workflow for multiple references
 
 TBA
 
-## Words which are partial references
 
-Words marked as **2** (*Alba* in *Alba Longa* or *Alba Regia*, *Italiae* in *urbes Italiae*) have to be connected with other parts of their phrase -- their CITE URN annotations must point to the same CITE URN place and CITE URN period annotations (while each part of the phrase receives a separate CITE lemma and morphological annotation).
-
-A simple diagram of the situation (taking into account just the place and period identifications):
-
-![Diagram of Albam Longam, simple](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cite-pelagios-partial-simple.png)
-
-A more complex view of the situation, taking into account place, period, lemmas and morphology:
-
-![Diagram of Albam Longam, complex](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cite-pelagios.png)
-
-Annotating of partial references is done with the support of a special CroALa Pelagios page which lists each word from the sentence (or verse) alongside with their CTS URNs.
-
-### Workflow
+### A sketch
 
 1. Open the URL of the sentence / line with the *estlocus2* reference, for example, the sentence containing the word *Alba* (which you have marked as *estlocus2*)
 2. Read the sentence or the verse, find the remaining parts of the place reference phrase
