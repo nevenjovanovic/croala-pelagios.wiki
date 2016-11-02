@@ -4,6 +4,13 @@
 
 ## Locally
 
+### Update the CTS editions and their indices
+
+1. Git pull
+2. Recreate `cp-2-texts` database (editions) and `cp-cts-urns` (indices): [create-cp.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp.bxs) (**REMEMBER** to change paths for the local system!)
+3. Export updated documents from the `cp-2-texts`: [export-files.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/export-files.bxs)
+4. Git commit / push
+
 ### Update the lemma annotation and the latlexents db
 
 1. Pull xlsx files from Google Drive, convert to csv using the Bash script [convert-xlsx.sh](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bash/convert-xlsx.sh)
