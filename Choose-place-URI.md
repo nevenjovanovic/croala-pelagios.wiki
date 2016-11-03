@@ -9,14 +9,28 @@ Places are usually denoted by names. However, different places may have same nam
 1. Open the Google Spreadsheet you have been assigned
 2. Select a `estlocus1` record for the first round, `estlocus3` for the second one
 2. Identify the place mentioned in the record
-2. In the "LOCI CITE URN" column, enter **just the five-digit number** from the CITE URN of the place identification; for example, if the *Basilica di Sant'Ambrogio, Milano* has been assigned our CITE URN `urn:cite:croala:loci.id.loc14996`, you enter only the `14996` part
+2. In the "LOCI CITE URN" column (the fifth one), enter **just the five-digit number** from the CITE URN of the place identification; for example, if the *Basilica di Sant'Ambrogio, Milano* has been assigned our CITE URN `urn:cite:croala:loci.id.loc14996`, you enter only the `14996` part
 5. Repeat with the next `estlocus1`
+
+Example of a row before annotation:
+
+estlocus | verbum | textus  | lemma |  Loci CITE URN | Annotavit | CTS URN | Sequentia 
+----- | ----- | ------ | ------ | ------ | ------ | ----- | -------
+estlocus1|Iordanem	Iordanem , loto sacra fluenta Deo ?	 | Jordanes | 99999 | ANNOTATOR |	urn:cts:croala:crije02.croala292491.croala-lat2w:body.div1.div1.l264.w1 | 9214
+
+Example of a row after annotation:
+
+estlocus | verbum | textus  | lemma |  Loci CITE URN | Annotavit | CTS URN | Sequentia 
+----- | ----- | ------ | ------ | ------ | ------ | ----- | -------
+estlocus1|Iordanem	Iordanem , loto sacra fluenta Deo ?	 | Jordanes | 12345 | NJ |	urn:cts:croala:crije02.croala292491.croala-lat2w:body.div1.div1.l264.w1 | 9214
+
 
 ## Choosing a place URN
 
 Check whether a place already has a CITE URN assigned in *CroALa index locorum*: use the URL [citelocus](http://croala.ffzg.unizg.hr/basex/citelocus/). Add first letters of the Latin place name after the `/` slash.
 
 Expect the following outcomes:
+
 1. The place already has a CITE URN in our table
 2. The place does not have a CITE URN
 
@@ -31,9 +45,33 @@ If a CITE URN for the place is missing, you have to choose a URI and add it to o
 There are many repositories of URIs for places. For *CroALa index locorum*, we look for URIs in the following sources, in the following order:
 
 1. Pleiades for ancient places (see [What are Pleiades URIs?](https://pleiades.stoa.org/help/what-are-pleiades-uris))
-2. Wikidata for places missing in Pleiades and for modern places (see [Wikidata:Data access](https://www.wikidata.org/wiki/Wikidata:Data_access))
-3. [Library of Congress](http://id.loc.gov/authorities/names.html), etc. (as necessary)
+2. Wikipedia and Wikidata for places missing in Pleiades and for modern places (see [Wikidata:Data access](https://www.wikidata.org/wiki/Wikidata:Data_access))
+3. Other sources: [Library of Congress](http://id.loc.gov/authorities/names.html), etc. (as necessary) Please, **discuss the missing URI with the team** using Github issues!
 
-## What to do if a place is not listed in the standard sources
+On Pleiades, a button will help you to copy the **Canonical URI for this page**. Paste the whole URI into the "URI" field.
 
-TBA
+![Pleiades screenshot - canonical URI](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/pleiades-iordanes.png)
+
+The Wikidata pages are conveniently reachable through the link "Wikidata item" in the left column of the relevant Wikipedia page.
+
+![Zagreb Wikipedia page screenshot - Wikidata link](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/wikipedia-wikidata-zg.png)
+
+On the Wikidata page for the place (in our case, Zagreb), choose the URL of the page.
+
+![Zagreb wikidata page screenshot](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/wikidata-zg.png)
+
+### What to do if a place is not listed in the standard sources
+
+As it is not possible to predict what will be missing, it will be best if we shared knowledge using Github issues. Describe what you need, how you are looking for it -- and the others will, hopefully, offer further suggestions.
+
+## Add a newly discovered URI to our spreadsheet catalog
+
+Our catalog is also a Google Spreadsheet, similar to the one used for lemmata. Here is a screenshot:
+
+![Index locorum spreadsheet catalog]()
+
+From the catalog spreadsheet we are rebuilding our database of place URNs. The database will be rebuilt every day, so you only have to check the last entries in the spreadsheet, those of the day before. If the place identification you are looking for is still missing, you have to add a new entry to the spreadsheet.
+
+Fill out the fields like this:
+
+![Adding a new entry to the spreadsheet catalog]()
