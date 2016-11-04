@@ -16,18 +16,18 @@ Example of a row before annotation:
 
 estlocus | verbum | textus  | lemma |  Loci CITE URN | Annotavit | CTS URN | Sequentia 
 ----- | ----- | ------ | ------ | ------ | ------ | ----- | -------
-estlocus1|Iordanem	Iordanem , loto sacra fluenta Deo ?	 | Jordanes | 99999 | ANNOTATOR |	urn:cts:croala:crije02.croala292491.croala-lat2w:body.div1.div1.l264.w1 | 9214
+estlocus1|Iordanem | Iordanem , loto sacra fluenta Deo ?	 | Jordanes | 99999 | ANNOTATOR |	urn:cts:croala:crije02.croala292491.croala-lat2w:body.div1.div1.l264.w1 | 9214
 
 Example of a row after annotation:
 
 estlocus | verbum | textus  | lemma |  Loci CITE URN | Annotavit | CTS URN | Sequentia 
 ----- | ----- | ------ | ------ | ------ | ------ | ----- | -------
-estlocus1|Iordanem	Iordanem , loto sacra fluenta Deo ?	 | Jordanes | 12345 | NJ |	urn:cts:croala:crije02.croala292491.croala-lat2w:body.div1.div1.l264.w1 | 9214
+estlocus1|Iordanem | Iordanem , loto sacra fluenta Deo ?	 | Jordanes | 12345 | NJ |	urn:cts:croala:crije02.croala292491.croala-lat2w:body.div1.div1.l264.w1 | 9214
 
 
 ## Choosing a place URN
 
-Check whether a place already has a CITE URN assigned in *CroALa index locorum*: use the URL [citelocus](http://croala.ffzg.unizg.hr/basex/citelocus/). Add first letters of the Latin place name after the `/` slash, for example [citelocus/Pat](http://croala.ffzg.unizg.hr/basex/citelocus/Pat).
+Check whether a place already has a CITE URN assigned in *CroALa index locorum*: use the URL [citelocus/](http://croala.ffzg.unizg.hr/basex/citelocus/ZZZZ). After the `/` slash, add first letters of the Latin place name; for example [citelocus/Pat](http://croala.ffzg.unizg.hr/basex/citelocus/Pat).
 
 Expect the following outcomes:
 
@@ -62,13 +62,13 @@ On the Wikidata page for the place (in our case, Zagreb), choose the URL of the 
 
 ### What to do if a place is not listed in the standard sources
 
-As it is not possible to predict what will be missing, it will be best if we shared knowledge using Github issues. Describe what you need, how you are looking for it -- and the others will, hopefully, offer further suggestions.
+As it is not possible to predict what will be missing, it will be best if we shared knowledge and ideas using [Github issues](https://github.com/nevenjovanovic/croala-pelagios/issues). Describe what you need, how you are looking for it -- and the others will, hopefully, offer further suggestions.
 
-## Add a newly discovered URI to our spreadsheet catalog
+## Add the newly discovered URI to our spreadsheet catalog
 
 Our catalog is also a Google Spreadsheet, similar to the one used for lemmata. Here is a screenshot:
 
-![Index locorum spreadsheet catalog](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cp-loci-novi.png)
+![Index locorum spreadsheet catalog](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cp-loci-novi-spreadsheet.png)
 
 From the catalog spreadsheet we are rebuilding our database of place URNs. The database will be refreshed every day, so you only have to check the last entries in the spreadsheet, those of the day before. If the place identification you are looking for is still missing, you have to add a new entry to the spreadsheet.
 
@@ -82,3 +82,13 @@ Fill out the fields like this:
 + **datecreated**: the field will be filled in automatically, when you add your initials to the **creator** field
 
 ![Adding a new entry to the spreadsheet catalog](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cp-loci-add-new.png)
+
+# Summary: the algorithm
+
+In brief:
+
+1. Add place identification for each of your textual segments
+2. If an identification exists, select its five digits and paste in the `Loci CITE URN` field
+3. If there is no suitable identification, create a new one
+4. Add the new one (Latin lemma, standard name, URI, your initials) to the `loci-id-novi` Google Spreadsheet
+5. In case of doubt, open an issue!
