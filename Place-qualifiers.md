@@ -55,7 +55,7 @@ Nota | Verbum | Pars | Descriptio
 `urn:cite:croala:latlexent.lex38242.1` | urbes Asiae | parsRei | `urn:cite:croala:locusent.loc2233.1`
 `urn:cite:croala:loci.ana.nota.32223` | Asiae | resTota | `urn:cite:croala:locusent.loc4240.1`
 
-In this way, while two text segments *Alba* and *Longa* have been assigned only one CITE URN for place identification (`urn:cite:croala:locusent.loc5656.1`, through the *Alba Longa* lexical entity), the text segment *Asiae* has **two** place identifier annotations pointing towards it -- one via the *urbes Asiae* (`urn:cite:croala:locusent.loc2233.1`), another via the word itself (`urn:cite:croala:locusent.loc4240.1`). A query can be written saying "show me all place identifier annotations which point towards this particular CTS URN at any level" (directly or indirectly).
+In this way, while two text segments *Alba* and *Longa* have been assigned only one CITE URN for place identification (`urn:cite:croala:locusent.loc5656.1`, through the *Alba Longa* lexical entity), the text segment *Asiae* has **two** place identifier annotations pointing towards it -- one via the *urbes Asiae* (`urn:cite:croala:locusent.loc2233.1`), another via the word itself (`urn:cite:croala:locusent.loc4240.1`). A query can be formulated saying "show me all place identifier annotations which point towards this particular CTS URN at any level" (directly or indirectly).
 
 Again, we illustrate this with the diagram of "urbes Asiae" identified as things.
 

@@ -27,7 +27,7 @@ estlocus1|Iordanem	Iordanem , loto sacra fluenta Deo ?	 | Jordanes | 12345 | NJ 
 
 ## Choosing a place URN
 
-Check whether a place already has a CITE URN assigned in *CroALa index locorum*: use the URL [citelocus](http://croala.ffzg.unizg.hr/basex/citelocus/). Add first letters of the Latin place name after the `/` slash.
+Check whether a place already has a CITE URN assigned in *CroALa index locorum*: use the URL [citelocus](http://croala.ffzg.unizg.hr/basex/citelocus/). Add first letters of the Latin place name after the `/` slash, for example [citelocus/Pat](http://croala.ffzg.unizg.hr/basex/citelocus/Pat).
 
 Expect the following outcomes:
 
@@ -42,7 +42,7 @@ If a CITE URN for the place is missing, you have to choose a URI and add it to o
 
 ### How to choose a URI
 
-There are many repositories of URIs for places. For *CroALa index locorum*, we look for URIs in the following sources, in the following order:
+There are many repositories of URIs for places. For the *CroALa index locorum*, we look for URIs in the following sources, in the following order:
 
 1. Pleiades for ancient places (see [What are Pleiades URIs?](https://pleiades.stoa.org/help/what-are-pleiades-uris))
 2. Wikipedia and Wikidata for places missing in Pleiades and for modern places (see [Wikidata:Data access](https://www.wikidata.org/wiki/Wikidata:Data_access))
@@ -68,10 +68,17 @@ As it is not possible to predict what will be missing, it will be best if we sha
 
 Our catalog is also a Google Spreadsheet, similar to the one used for lemmata. Here is a screenshot:
 
-![Index locorum spreadsheet catalog]()
+![Index locorum spreadsheet catalog](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cp-loci-novi.png)
 
-From the catalog spreadsheet we are rebuilding our database of place URNs. The database will be rebuilt every day, so you only have to check the last entries in the spreadsheet, those of the day before. If the place identification you are looking for is still missing, you have to add a new entry to the spreadsheet.
+From the catalog spreadsheet we are rebuilding our database of place URNs. The database will be refreshed every day, so you only have to check the last entries in the spreadsheet, those of the day before. If the place identification you are looking for is still missing, you have to add a new entry to the spreadsheet.
 
 Fill out the fields like this:
 
-![Adding a new entry to the spreadsheet catalog]()
++ **nomen**: canonical Latin form of the name
++ **label**: main form used in data at the URI you have chosen
++ **uri**: URI (URL address) of the resource you have chosen, starting in `http://`
++ **citebody**: unique five-digits identification number of your new entry, starting from `89173` and growing incrementally - add 1 for each new entry
++ **creator**: your initials (will be replaced by your ORCID ID); one of AŽ, AS, NJ, NČ, ŽS
++ **datecreated**: the field will be filled in automatically, when you add your initials to the **creator** field
+
+![Adding a new entry to the spreadsheet catalog](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cp-loci-add-new.png)
