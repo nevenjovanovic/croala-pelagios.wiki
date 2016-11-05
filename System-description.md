@@ -77,6 +77,7 @@ All indices can be consulted as sortable tables; they are populated from spreads
 ### Index of CITE URNs
 
 + **DB name**: `cp-cite-urns`
++ **Validate XML with**: [schemas/cpciteurns.rng](https://github.com/nevenjovanovic/croala-pelagios/raw/master/schemas/cpciteurns.rng)
 + **Create on server with script**: [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs)
 + **Structure**: top element `list`, contains elements `w`:
   + **@n**: the CTS URN of node in the edition
@@ -87,7 +88,22 @@ All indices can be consulted as sortable tables; they are populated from spreads
 
 ### Index of places
 
+Unique identifications of places being referred to in the CroALa texts, with URIs to linked open data information elsewhere on the internet (Pleiades, Wikipedia).
+
 + **DB name**: `cp-loci`
++ **XML source**: `cpplaces.xml`
++ **Validate XML with**: [schemas/cpplaces.rng](https://github.com/nevenjovanovic/croala-pelagios/raw/master/schemas/cpplaces.rng)
++ **Create db with script**: [scripts/bxs/create-cp-loci.bxs](https://github.com/nevenjovanovic/croala-pelagios/raw/master/scripts/bxs/create-cp-loci.bxs) (pull from Github repo)
++ **Test with**: [scripts/xq/testing/test-cp-places.xqm](https://github.com/nevenjovanovic/croala-pelagios/raw/master/scripts/xq/testing/test-cp-places.xqm)
++ **Structure**: `list / record / nomen , label , uri/@citeid @citeurn , creator , datecreated`;
+    + `nomen`: Latin lemma of the place name
+    + `label`: main standard name used in the linked open data source
+    + `uri`: URI of the linked open data source (foreign key)
+    + `citebody`: five-digit unique ID reference, part of the CITE URN
+       + `@citeid`: unique ID starting with `locid`: `locid12214`  (primary key)
+       + `@citeurn`: full CITE URN identifying our annotation about the place, for example `urn:cite:croala:loci.locid12214`
+	+ `creator`: full URL of the annotator's ORCID identifier: `http://orcid.org/0000-0002-9119-399X`
+	+ `datecreated`: creation date, in international date format: `2016-09-03`
 
 ### Index of periods
 
@@ -95,38 +111,59 @@ All indices can be consulted as sortable tables; they are populated from spreads
 
 ### Index of fictional statuses
 
+TBA
+
 ### Indices of grammatical categories
 
-+ **DB name**: `cp-latlexents`; holds lemma entries and short definitions for Latin words in the collection (and others)
++ **DB name**: `cp-latlexents`; holds lemma entries and CITE URNs for Latin words; homonyms, names are not distinguished; one canonical form is chosen, orthographical variants are not noted
++ **Validate XML with**: [schemas/cplatlexents.rng](https://github.com/nevenjovanovic/croala-pelagios/raw/master/schemas/cplatlexents.rng)
 + **Create on server with script**:  [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs); calls [create-cp-latlexent-from-perseus-csv-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/create-cp-latlexent-from-perseus-csv-server.xq) and [add-croala-to-cp-latlexents-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/add-croala-to-cp-latlexents-server.xq)
-+ **Structure**: `csv / record / entry`; there are two files in the db, one from the Perseus Lexical Inventory, another from CroALa
++ **Structure**: `list / record / lemma , uri/@citeid , creator , datecreated`; some 50,000 entries come from the Perseus Lexical Inventory, others from CroALa
++ **XML source**: [csv/croala-latlexents-2.xml](https://github.com/nevenjovanovic/croala-pelagios/raw/master/csv/croala-latlexents-2.xml)
 + **Entries**:
-    + CITE URN of the record
-    + lemma
-	+ short definition
-	+ status (*proposed, review*)
-	+ redirect
-	+ created by
-	+ reviewed by
-    + date created
-	+ date reviewed
+    + `lemma`: lemma (all upper-case), format `SUCCESSIO`
+    + `uri`: CITE URN of the record, format `urn:cite:croala:latlexent.lex515691168`
+	+ `@citeid`: unique ID, last part of the CITE URN, `lex515691168` (primary key)
+	+ `creator`: URL of the annotator's ORCID identifier, if known; format `http://orcid.org/0000-0001-5515-6545`
+    + `datecreated`: date created, if known; international date format `2016-10-31`
 
 + **DB name**: `cp-latmorph`; holds codes and descriptions of morphological features of Latin words (mostly nominal forms)
-+ **Create from XML**: latmorph.xml
++ **Validate XML with**: [schemas/cplatmorph.rng](https://github.com/nevenjovanovic/croala-pelagios/raw/master/schemas/cplatmorph.rng)
++ **XML source**: [csv/latmorph.xml](https://github.com/nevenjovanovic/croala-pelagios/raw/master/csv/latmorph.xml)
 + **Create on server with script**:  [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs)
-+ **Structure**: `csv / record / entry`
++ **Structure**: `list / record / morphcode/@citeid @citeurn , label`
 + **Entries**:
-    + CITE URN of the feature combination (for example, "noun, singular, feminine, accusative")
-    + morphology code according to the [Perseus / Arethusa tagset](https://github.com/PerseusDL/treebank_data/blob/master/v2.1/Latin/TAGSET.txt)
-	+ Latin description of the feature combination (for example, "nomen, singularis, femininum, accusativus")
+    + `morphcode`: morphology code according to the [Perseus / Arethusa tagset](https://github.com/PerseusDL/treebank_data/blob/master/v2.1/Latin/TAGSET.txt), format `n-s---fa-`
+    + `morphcode/@citeid`: unique ID of the morphology combination, last part of the CITE URN, format `morph4857901` (primary key)
+    + `morphcode/@citeurn`: CITE URN identifier of the feature combination (for example, "noun, singular, feminine, accusative"), format `urn:cite:croala:latmorph.morph4857901.1`
+	+ `label`: Latin description of the feature combination, format `nomen, singularis, femininum, accusativus`
 
+## Annotations of textual segments
+
+### Annotations of lemmata
 
 + **DB name**: `cp-cite-lemmata`; holds lemmatizing annotations of individual segments (words) in our editions
-+ **Create from XML**: cite-lemmata.xml
++ **Create from XML**: [csv/cite-lemmata.xml](https://github.com/nevenjovanovic/croala-pelagios/raw/master/csv/cite-lemmata.xml)
 + **Create on server with script**: [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs)
 
+### Annotations of morphological analysis
+
 + **DB name**: `cp-cite-morphs`; holds morphological annotations of individual segments (words) in our editions
-+ **Create from XML**: cp-morphs-annotations.xml
++ **XML source**: cp-morphs-annotations.xml
 + **Create on server with script**:  [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs)
 
+### Annotations of place identifications
 
+TBA
+
+### Annotations of period identifications
+
+TBA
+
+### Annotations of fictional status
+
+TBA
+
+## Annotations of phrases (multiword expressions)
+
+TBA
