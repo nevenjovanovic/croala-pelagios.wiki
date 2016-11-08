@@ -1,6 +1,23 @@
 # Updating workflow
 
+## Validation
+
+To know what should be in each field of our annotation database tables, and to check whether everything is in place, we use XML schemas written in RELAX NG.
+
+The validating schemas are in [schemas](https://github.com/nevenjovanovic/croala-pelagios/tree/master/schemas). A sample XQuery used for validation can be found in [scripts/xq/validate](https://github.com/nevenjovanovic/croala-pelagios/tree/master/scripts/xq/validate).
+
+### Background
+
+Useful RELAX NG links:
+
++ [Tutorial](http://relaxng.org/tutorial-20011203.html)
++ [Book](http://books.xmlschemata.org/relaxng/page2.html) (O'Reilly & Associates, ISBN: 0596004214)
++ [oXygen as a RELAX NG Schema editor](https://www.oxygenxml.com/xml_editor/relaxng_schema_editor.html)
++ [BaseX and validation](http://docs.basex.org/wiki/Validation_Module) (we use mostly `validate:rng-info`)
+
 ## Tests
+
+TBA
 
 ## Locally
 
