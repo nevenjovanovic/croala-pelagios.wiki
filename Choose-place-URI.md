@@ -24,6 +24,24 @@ estlocus | verbum | textus  | lemma |  Loci CITE URN | Annotavit | CTS URN | Seq
 ----- | ----- | ------ | ------ | ------ | ------ | ----- | -------
 estlocus1|Iordanem | Iordanem , loto sacra fluenta Deo ?	 | Jordanes | 12345 | NJ |	urn:cts:croala:crije02.croala292491.croala-lat2w:body.div1.div1.l264.w1 | 9214
 
+### Upute za komentiranje (Croatian version)
+
+1. U dokumentu `...loci-id` (npr. `marulic-loci-id`) treba popuniti **Loci nomen**, latinsko ime mjesta koje se spominje na određenom mjestu; za `Sithonio`, lema `Sithonius`, **Loci nomen** *Sithone*
+2. Zatim treba popuniti **Loci CITE URN** -- za *Sithone*, dodati onu peteroznamenkastu brojčanu oznaku koja se već nalazi na [croala.ffzg.unizg.hr/basex/citelocus/Si](http://croala.ffzg.unizg.hr/basex/citelocus/Si)... 
+   3. Ako takve **ima** (treba provjeriti)
+   3. Ako provjera pokaže da je **nema**, treba u svoj spreadsheet unijeti jednu od brojki koje su za vas kao komentatora rezervirane (npr. `38501` - *bez razmaka*)
+   4. Ako identifikacije mjesta **nema** na [croala.ffzg.unizg.hr/basex/citelocus/Si](http://croala.ffzg.unizg.hr/basex/citelocus/Si), treba URI potražiti u Pleiades ili Wikidata resursima mjesta
+       5. Ako u Pleiades ili Wikidata **ne možete naći** odgovarajući URI... 
+	      6. Otvorite "tiket" na [croala-pelagios/issues](https://github.com/nevenjovanovic/croala-pelagios/issues)
+       5. Ako je identifikacija mjesta **nađena**, pređete u Google Spreadsheet `loci-id-novi` i popunjavate novi red:
+          1. latinsko ime mjesta
+	      2. uobičajeno ime mjesta (prvo na Wikidata ili Pelagios)
+	      3. `http` URL adresa izvora (stranice s Pleiades/
+Wikidata podacima); za Sithone: `https://pleiades.stoa.org/places/507462`
+	      4. u rubriku `citebody` unesete **Loci CITE URN** koji ste dodijelili u svome `...loci-id` spreadsheetu
+	      5. u rubriku `creator` upišete svoj ORCID broj
+
+
 
 ## Choosing a place URN
 
