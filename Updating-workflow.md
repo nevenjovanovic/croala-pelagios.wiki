@@ -33,6 +33,9 @@ TBA
 1. Pull xlsx files from Google Drive, convert to csv using the Bash script [convert-xlsx.sh](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bash/convert-xlsx.sh)
 2. Rebuild databases (texts, cts urns indexes, lexical inventory, lemma annotations) locally; **order is important**:
     1. Run the [scripts/xq/cp-latlexent/update-citeurns-from-csv.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/update-citeurns-from-csv.xq) to add new CITE URNs for annotation of textual segments (`urn:cite:croala:loci.anaNUMBER`). The script pulls from Github repository CSV files with lexical and morphological annotations (`AUTHOR-loci-morphologia.csv`) and updates the `cp-cite-urns` database
+	   1. Export the DB to file [csv/cp-citeurns.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/cp-citeurns.xml)
+	   2. Git commit, push
+	   2. Elsewhere, Git pull, then run the [scripts/bxs/create-cp-cite-urns.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-urns.bxs) BaseX script to rebuild the database
 	2. Having updated the `cp-cite-urns` DB, run the [scripts/xq/cp-latlexent/update-annotations-from-csv-latlexent.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/update-annotations-from-csv-latlexent.xq) script. It pulls the same CSV files from the repository and (currently) returns a XML document which should be first validated (using the `validate:rng-report` BaseX function), then used to update the lemmatization database `cp-cite-lemmata`:
 	   1. Git commit / push [csv/cite-lemmata.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/cite-lemmata.xml)
 	   2. Run locally the BaseX script [scripts/bxs/create-cp-cite-lemmata.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-lemmata.bxs)
