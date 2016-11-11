@@ -31,7 +31,15 @@ TBA
 ### Update the lemma annotation and the latlexents db
 
 1. Pull xlsx files from Google Drive, convert to csv using the Bash script [convert-xlsx.sh](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bash/convert-xlsx.sh)
-2. Rebuild databases (texts, cts urns indexes, lexical inventory, lemma annotations) locally
+2. Rebuild databases (texts, cts urns indexes, lexical inventory, lemma annotations) locally; **order is important**:
+    1. Run the [scripts/xq/cp-latlexent/update-citeurns-from-csv.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/update-citeurns-from-csv.xq) to add new CITE URNs for annotation of textual segments (`urn:cite:croala:loci.anaNUMBER`). The script pulls from Github repository CSV files with lexical and morphological annotations (`AUTHOR-loci-morphologia.csv`) and updates the `cp-cite-urns` database
+	2. Having updated the `cp-cite-urns` DB, run the [scripts/xq/cp-latlexent/update-annotations-from-csv-latlexent.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/update-annotations-from-csv-latlexent.xq) script. It pulls the same CSV files from the repository and (currently) returns a XML document which should be first validated (using the `validate:rng-report` BaseX function), then used to update the lemmatization database `cp-cite-lemmata`:
+	   1. Git commit / push [csv/cite-lemmata.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/cite-lemmata.xml)
+	   2. Run locally the BaseX script [scripts/bxs/create-cp-cite-lemmata.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-lemmata.bxs)
+	3. After updating the `cp-cite-lemmata` db, run the XQuery [scripts/xq/cp-latlexent/update-morph-annotations-from-csv.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/update-morph-annotations-from-csv.xq) to validate the document which should replace `list` node in the `cp-cite-morphs` database
+	   1. If the document validates, write it to file `cite-morphs.xml` and update the `cp-cite-morphs` db using Git commit / pull, then [scripts/bxs/create-cp-cite-morphs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-morphs.bxs)
+	   2. If the document does not validate, write it to file `cite-morphs2.xml` and use oXygen (with the validation schema [schemas/cpcitemorphs.rng](https://github.com/nevenjovanovic/croala-pelagios/raw/master/schemas/cpcitemorphs.rng)) to inspect and remove errors
+	   3. Git commit, push, rebuild the database with [scripts/bxs/create-cp-cite-morphs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-morphs.bxs)
 3. Add new entries to CroALa lexical inventory
   3. Pull xlsx from Google Drive, convert to csv using the Bash script [new-latlexents-csv.sh](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bash/new-latlexents-csv.sh)
   4. Add new entries to the `cp-latlexents` database: [update-latlexents-from-csv.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/update-latlexents-from-csv.xq)
