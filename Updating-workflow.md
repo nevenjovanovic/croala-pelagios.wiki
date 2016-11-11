@@ -43,14 +43,16 @@ TBA
 	   1. If the document validates, write it to file `cite-morphs.xml` and update the `cp-cite-morphs` db using Git commit / pull, then [scripts/bxs/create-cp-cite-morphs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-morphs.bxs)
 	   2. If the document does not validate, write it to file `cite-morphs2.xml` and use oXygen (with the validation schema [schemas/cpcitemorphs.rng](https://github.com/nevenjovanovic/croala-pelagios/raw/master/schemas/cpcitemorphs.rng)) to inspect and remove errors
 	   3. Git commit, push, rebuild the database with [scripts/bxs/create-cp-cite-morphs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-morphs.bxs)
+2. Check (locally) whether the databases have been updated on the deployment server by running the [scripts/xq/cp-latlexent/check-for-cp-databases-on-server.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/check-for-cp-databases-on-server.xq)
 3. Add new entries to CroALa lexical inventory
   3. Pull xlsx from Google Drive, convert to csv using the Bash script [new-latlexents-csv.sh](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bash/new-latlexents-csv.sh)
   4. Add new entries to the `cp-latlexents` database: [update-latlexents-from-csv.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/update-latlexents-from-csv.xq)
-  5. Export the `cp-croala-latlexents.xml` file from the database to the repository: [export-updated-croalalatlexents.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/export-updated-croalalatlexents.xq)
-  6. On server, pull updates from origin
-  7. Using updated files, rebuild the `cp-croala-latlexents.xml` with [create-cp-latlexent-server.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-latlexent-server.bxs)
-4. Add new entries to the lemmatizing annotations database
-5. Test everything
+  5. Export the `cp-croala-latlexents.2.xml` file from the database to the repository: [export-updated-croalalatlexents.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/export-updated-croalalatlexents.xq)
+  6. Git commit, push
+  6. On server, Git pull
+  7. On server, run [create-cp-latlexents.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-latlexents.bxs) which pulls the exported file from the repository
+4. Add new entries to the lemmatizing annotations database **TBA**
+5. Test everything **TBA**
 
 ## On the development server
 
