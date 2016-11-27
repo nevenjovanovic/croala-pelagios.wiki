@@ -52,6 +52,14 @@ TBA
 4. Add new entries to the lemmatizing annotations database
 5. Test everything
 
+### Update the list of places
+
+The database `cp-loci` is built from the `cpplaces.xml` source file, which should validate with [schemas/cpplaces.rng](https://github.com/nevenjovanovic/croala-pelagios/raw/master/schemas/cpplaces.rng).
+
+The file is created with [scripts/xq/cp-db/cp-create-cpplaces.xq](https://github.com/nevenjovanovic/croala-pelagios/raw/master/scripts/xq/cp-db/cp-create-cpplaces.xq) (phase 1), then with [scripts/xq/cp-db/cp-reformat-cpplaces-new.xq](https://github.com/nevenjovanovic/croala-pelagios/raw/master/scripts/xq/cp-db/cp-reformat-cpplaces-new.xq) (includes validation as condition).
+
+Both XQueries should be combined, that is, run from a single query.
+
 ## On the development server
 
 1. Git pull repository
