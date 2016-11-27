@@ -154,7 +154,21 @@ TBA
 
 ### Annotations of place identifications
 
-TBA
++ **DB name**: `cp-cite-loci`; holds annotations identifying places mentioned in individual segments (words) in our editions
++ **XML source**: cite-loci.xml
++ **Create with script**: `scripts/xq/cp-db/update-cp-cite-loci.xq`
++ **Create on server with script**: TBA
+
+How to update place identifications:
+
+1. Run Bash script `convert-xlsx-loci.sh` (for example, `./convert-xlsx-loci.sh /home/neven/rad/croalapelagiosxml/csv /home/neven/rad/croalapelagiosxml/oznaceno/`); the script pulls XLSX files with identifications of places from our Google Spreadsheet directory
+2. Copy the CSV files from the target directory (`.../oznaceno` in the example above) to the `csv/loci` directory in the repository; for example, `rsync -avzP /home/neven/rad/croalapelagiosxml/oznaceno/*-loci-id.csv /home/neven/rad/croala-pelagios/csv/loci/`
+3. Pull, Commit, Push to update the Github version of the repository
+4. Run `scripts/xq/cp-db/update-cp-cite-loci.xq`, which writes results to file `csv/loci/cp-cite-loci.xml`
+5. Pull, Commit, Push
+6. Validate and test
+
+
 
 ### Annotations of period identifications
 
