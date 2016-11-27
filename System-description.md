@@ -155,8 +155,11 @@ TBA
 ### Annotations of place identifications
 
 + **DB name**: `cp-cite-loci`; holds annotations identifying places mentioned in individual segments (words) in our editions
-+ **XML source**: cite-loci.xml
-+ **Create with script**: `scripts/xq/cp-db/update-cp-cite-loci.xq`
++ **XML source**: [cp-cite-loci.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/loci/cp-cite-loci.xml)
++ **Create XML source with script**: [scripts/xq/cp-db/update-cp-cite-loci.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/update-cp-cite-loci.xq)
++ **Create DB with script**: [scripts/bxs/create-cp-cite-loci.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-loci.bxs)
++ **Validate with**: [schemas/cpciteloci-record.rng](https://github.com/nevenjovanovic/croala-pelagios/blob/master/schemas/cpciteloci-record.rng)
++ **Test with**: [test-cp-cite-loci.xqm](https://github.com/nevenjovanovic/croala-pelagios/raw/master/scripts/xq/testing/test-cp-cite-loci.xqm)
 + **Create on server with script**: TBA
 
 How to update place identifications:
