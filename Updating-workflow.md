@@ -48,7 +48,7 @@ TBA
   4. Add new entries to the `cp-latlexents` database: [update-latlexents-from-csv.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/update-latlexents-from-csv.xq)
   5. Export the `cp-croala-latlexents.xml` file from the database to the repository: [export-updated-croalalatlexents.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/export-updated-croalalatlexents.xq)
   6. On server, pull updates from origin
-  7. Using updated files, rebuild the `cp-croala-latlexents.xml` with [create-cp-latlexent-server.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-latlexent-server.bxs)
+  7. Using updated files, rebuild the `cp-latlexents` DB with [create-cp-latlexents.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-latlexents.bxs)
 4. Add new entries to the lemmatizing annotations database
 5. Test everything
 
