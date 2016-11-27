@@ -4,4 +4,8 @@ Contrary to places, for periods there are not many URI sources. We rely mainly o
 
 As periods in PeriodO are regionally dependent, there are no particularly good solutions for certain regions (for example, for what is today Croatia). Some creativity is required.
 
-The periods **already used in CroALa Pelagios** can be consulted here: [croala.ffzg.unizg.hr/basex/cp/citeperiods](http://croala.ffzg.unizg.hr/basex/cp/citeperiods).
+The periods **already used in CroALa Pelagios** can be consulted here: [croala.ffzg.unizg.hr/basex/cp-aetates](http://croala.ffzg.unizg.hr/basex/cp-aetates).
+
+## Periods of the mythical time
+
+The 
