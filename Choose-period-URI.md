@@ -14,6 +14,13 @@ To the PeriodO dataset we have added two sets of "imaginary" periods. The first 
 
 ## Annotating a segment with a period URI
 
+Each annotator has a spreadsheet, in which two fields should be filled out for each row:
+
+1. `AETATIS CITE URN` -- add just the five-digit number (without the `aetas` prefix) from the [croala.ffzg.unizg.hr/basex/cp-aetates](http://croala.ffzg.unizg.hr/basex/cp-aetates), or from the `aetates-id-novae` spreadsheet (see below)
+2. `ANNOTATOR INITIALS` -- as usual, AS or AŽ or NČ or NJ or ZS
+
+Please, *do not add anything else to these fields* (asterisks, comments, combinations of initials). This is a problem for later automatic processing. If an internal comment is needed, use column "J" to add it.
+
 ## Adding a new URI to the collection
 
 If a period should be added to the `aetates-id-novae` spreadsheet, there are two possible approaches.
