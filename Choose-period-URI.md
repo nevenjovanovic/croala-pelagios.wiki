@@ -8,4 +8,28 @@ The periods **already used in CroALa Pelagios** can be consulted here: [croala.f
 
 ## Periods of the mythical time
 
-The 
+To the PeriodO dataset we have added two sets of "imaginary" periods. The first one, prepared by Alexander Simrell, covers ages of Greek and Roman mythology; the second, compiled by Neven Jovanović, deals with the part of Biblical history which is today, by consensus, considered legendary. Both sets of periods can be seen in [croala.ffzg.unizg.hr/basex/cp-aetates](http://croala.ffzg.unizg.hr/basex/cp-aetates).
+
+# Choosing a URI for a period, more detailed instructions
+
+## Annotating a segment with a period URI
+
+## Adding a new URI to the collection
+
+If a period should be added to the `aetates-id-novae` spreadsheet, there are two possible approaches.
+
+### A period exists in PeriodO and should be added to our list
+
++ Add a new row, filling out the following fields:
+    1. `citebody` -- it should begin with `aetas` and the number should be unique. The annotators can use the same sets of numbers which were assigned to them for places
+    2. `label` -- add a short description of the period, in English
+	3. `uri` -- copy the URI from PeriodO; their URIs have the form `http://n2t.net/ark:/99152/p03wskdf7wk` (they start with `http://n2t.net/ark:/`, and in PeriodO they follow the word "Permalink")
+	4. `creator` -- the annotator's ORCID identification URI
+	5. `date created` -- current date
+
+### A period does not exist in Period0
+
++ Add a new row as above, supplying your own short description (`label`). The description should include, if possible, years for beginning and end of the period.
++ For `citebody` and `uri`, choose a number from your assigned range as you would do for a PeriodO period; start with `aetas`, too
++ The `uri` should have the format `http://croala.ffzg.unizg.hr/basex/aetates/urn:cite:croala:aetates.aetasNNNNN` (NNNNN is a five-digit number), for example, `http://croala.ffzg.unizg.hr/basex/aetates/urn:cite:croala:aetates.aetas09901`. Do not worry because the URL currently points nowhere, that is, there is nothing at that address; we will add the content there as soon as possible
+
