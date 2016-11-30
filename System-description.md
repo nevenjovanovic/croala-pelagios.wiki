@@ -154,7 +154,24 @@ TBA
 
 ### Annotations of place identifications
 
-TBA
++ **DB name**: `cp-cite-loci`; holds annotations identifying places mentioned in individual segments (words) in our editions
++ **XML source**: [cp-cite-loci.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/loci/cp-cite-loci.xml)
++ **Create XML source with script**: [scripts/xq/cp-db/update-cp-cite-loci.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/update-cp-cite-loci.xq)
++ **Create DB with script**: [scripts/bxs/create-cp-cite-loci.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-loci.bxs)
++ **Validate with**: [schemas/cpciteloci-record.rng](https://github.com/nevenjovanovic/croala-pelagios/blob/master/schemas/cpciteloci-record.rng)
++ **Test with**: [test-cp-cite-loci.xqm](https://github.com/nevenjovanovic/croala-pelagios/raw/master/scripts/xq/testing/test-cp-cite-loci.xqm)
++ **Create on server with script**: TBA
+
+How to update place identifications:
+
+1. Run Bash script `convert-xlsx-loci.sh` (for example, `./convert-xlsx-loci.sh /home/neven/rad/croalapelagiosxml/csv /home/neven/rad/croalapelagiosxml/oznaceno/`); the script pulls XLSX files with identifications of places from our Google Spreadsheet directory
+2. Copy the CSV files from the target directory (`.../oznaceno` in the example above) to the `csv/loci` directory in the repository; for example, `rsync -avzP /home/neven/rad/croalapelagiosxml/oznaceno/*-loci-id.csv /home/neven/rad/croala-pelagios/csv/loci/`
+3. Pull, Commit, Push to update the Github version of the repository
+4. Run `scripts/xq/cp-db/update-cp-cite-loci.xq`, which writes results to file `csv/loci/cp-cite-loci.xml`
+5. Pull, Commit, Push
+6. Validate and test
+
+
 
 ### Annotations of period identifications
 

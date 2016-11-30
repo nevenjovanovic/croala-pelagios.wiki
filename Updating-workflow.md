@@ -47,12 +47,22 @@ TBA
 3. Add new entries to CroALa lexical inventory
   3. Pull xlsx from Google Drive, convert to csv using the Bash script [new-latlexents-csv.sh](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bash/new-latlexents-csv.sh)
   4. Add new entries to the `cp-latlexents` database: [update-latlexents-from-csv.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/update-latlexents-from-csv.xq)
+
   5. Export the `cp-croala-latlexents.2.xml` file from the database to the repository: [export-updated-croalalatlexents.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-latlexent/export-updated-croalalatlexents.xq)
   6. Git commit, push
   6. On server, Git pull
   7. On server, run [create-cp-latlexents.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-latlexents.bxs) which pulls the exported file from the repository
 4. Add new entries to the lemmatizing annotations database **TBA**
 5. Test everything **TBA**
+
+
+### Update the list of places
+
+The database `cp-loci` is built from the `cpplaces.xml` source file, which should validate with [schemas/cpplaces.rng](https://github.com/nevenjovanovic/croala-pelagios/raw/master/schemas/cpplaces.rng).
+
+The file is created with [scripts/xq/cp-db/cp-create-cpplaces.xq](https://github.com/nevenjovanovic/croala-pelagios/raw/master/scripts/xq/cp-db/cp-create-cpplaces.xq) (phase 1), then with [scripts/xq/cp-db/cp-reformat-cpplaces-new.xq](https://github.com/nevenjovanovic/croala-pelagios/raw/master/scripts/xq/cp-db/cp-reformat-cpplaces-new.xq) (includes validation as condition).
+
+Both XQueries should be combined, that is, run from a single query.
 
 ## On the development server
 
