@@ -19,14 +19,23 @@ Useful RELAX NG links:
 
 TBA
 
-## Locally
+# Updating local databases
 
-### Update the CTS editions and their indices
+## Update the CTS editions and their indices
 
 1. Git pull
 2. Recreate `cp-2-texts` database (editions) and `cp-cts-urns` (indices): [create-cp.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp.bxs) (**REMEMBER** to change paths for the local system!)
 3. Export updated documents from the `cp-2-texts`: [export-files.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/export-files.bxs)
 4. Git commit / push
+
+## Update the `estlocus` analysis field
+
+1. Git pull
+2. Sync the Google spreadsheets using the []() Bash script
+3. Rsync the CSV files to the [csv/loci](csv/loci) directory
+4. Update databases `cp-cts-urns` and `cp-2-texts` by running the [scripts/xq/update-ana-from-csv-estlocus.xq](https://github.com/nevenjovanovic/croala-pelagios/raw/master/scripts/xq/update-ana-from-csv-estlocus.xq) XQuery
+5. Export XML editions to the [data/](data/) directory by running the [export-files.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/export-files.bxs) 
+6. Git pull, add, commit, push
 
 ### Update the lemma annotation and the latlexents db
 
