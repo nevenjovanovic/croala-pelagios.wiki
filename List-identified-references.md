@@ -17,7 +17,7 @@ A report on current counts of categories in our corpus can be found at the URL a
 
 Counts of categories for individual texts in the corpus are at the URL address [croala.ffzg.unizg.hr/basex/cp-estlocus-opera](http://croala.ffzg.unizg.hr/basex/cp-estlocus-opera).
 
-An index of segments which contain words belonging to a certain category is at the URL [TBA]() for the whole corpus (and the `estlocus1` value), or at the URL such as [TBA]() (for the text `` and value ``).
+An index of segments which contain words belonging to a certain category is at the URL [croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus3](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus3) for the whole corpus (`corpus`) and the `estlocus3` value, or at the URL such as [croala.ffzg.unizg.hr/basex/cp-loci/urn:cts:croala:crije01.croala789994.croala-lat2w/estlocus2](http://croala.ffzg.unizg.hr/basex/cp-loci/urn:cts:croala:crije01.croala789994.croala-lat2w/estlocus2) (for the text `urn:cts:croala:crije01.croala789994.croala-lat2w` and value `estlocus2`).
 
 ## Workplaces
 
