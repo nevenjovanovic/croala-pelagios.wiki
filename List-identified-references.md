@@ -15,9 +15,9 @@ We distinguish five categories of explicit verbal references to named places in 
 
 A report on current counts of categories in our corpus can be found at the URL address [croala.ffzg.unizg.hr/basex/cp-estlocus-omnes](http://croala.ffzg.unizg.hr/basex/cp-estlocus-omnes).
 
-Counts of categories for individual texts in the corpus are at the URL address [TBA]().
+Counts of categories for individual texts in the corpus are at the URL address [croala.ffzg.unizg.hr/basex/cp-estlocus-opera](http://croala.ffzg.unizg.hr/basex/cp-estlocus-opera).
 
-An index of segments in individual texts which contain words belonging to a category is at the URL [TBA]().
+An index of segments which contain words belonging to a certain category is at the URL [TBA]() for the whole corpus (and the `estlocus1` value), or at the URL such as [TBA]() (for the text `` and value ``).
 
 ## Workplaces
 
