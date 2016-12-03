@@ -1,0 +1,1 @@
+![Dalmatia, 15th century](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/dalmatia-mini.jpg)
