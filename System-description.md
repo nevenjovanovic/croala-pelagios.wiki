@@ -156,7 +156,7 @@ TBA
 
 + **DB name**: `cp-cite-loci`; holds annotations identifying places mentioned in individual segments (words) in our editions
 + **XML source**: [cp-cite-loci.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/loci/cp-cite-loci.xml)
-+ **Update XML source from CSV** with scrip: [scripts/xq/cp-db/update-cp-cite-loci.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/update-cp-cite-loci.xq) (pull CSV files from Github repo)
++ **Update XML source from CSV** with script: [scripts/xq/cp-db/update-cp-cite-loci.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/update-cp-cite-loci.xq) (pull CSV files from Github repo)
 + **Create DB with script** (pulling the XML source file from Github repo): [scripts/bxs/create-cp-cite-loci.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-loci.bxs)
 + **Validate with**: [schemas/cpciteloci-record.rng](https://github.com/nevenjovanovic/croala-pelagios/blob/master/schemas/cpciteloci-record.rng)
 + **Test with**: [test-cp-cite-loci.xqm](https://github.com/nevenjovanovic/croala-pelagios/raw/master/scripts/xq/testing/test-cp-cite-loci.xqm)
