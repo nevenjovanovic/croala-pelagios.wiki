@@ -157,10 +157,28 @@ TBA
 + **DB name**: `cp-cite-loci`; holds annotations identifying places mentioned in individual segments (words) in our editions
 + **XML source**: [cp-cite-loci.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/loci/cp-cite-loci.xml)
 + **Create XML source with script**: [scripts/xq/cp-db/update-cp-cite-loci.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/update-cp-cite-loci.xq)
-+ **Create DB with script**: [scripts/bxs/create-cp-cite-loci.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-loci.bxs)
++ **Create DB with script** (pulling the XML source file from Github repo): [scripts/bxs/create-cp-cite-loci.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-loci.bxs)
 + **Validate with**: [schemas/cpciteloci-record.rng](https://github.com/nevenjovanovic/croala-pelagios/blob/master/schemas/cpciteloci-record.rng)
 + **Test with**: [test-cp-cite-loci.xqm](https://github.com/nevenjovanovic/croala-pelagios/raw/master/scripts/xq/testing/test-cp-cite-loci.xqm)
-+ **Create on server with script**: TBA
++ **Create on server with script**: `cp-cite-loci.sh`, calls script `create-cp-cite-loci.bxs`
+
+Structure of place identifications file:
+
+```xml
+
+<list>
+  <record xml:id="ana967754">
+    <citeurn>urn:cite:croala:loci.ana967754</citeurn>
+    <citelocus>urn:cite:croala:loci.locid56070</citelocus>
+    <ctsurn>urn:cts:croala:bunic02.croala1761880.croala-lat2w:front.app2.rdg2.div.head.app.rdg1.w8</ctsurn>
+    <creator>http://orcid.org/0000-0001-5515-6545</creator>
+  </record>
+  (...)
+</list>
+
+```
+
+`Citeurn` field identifies the annotation (a CITE URN). `Citelocus` points to the identified place (a CITE URN). `Ctsurn` points to the text segment (a CTS URN). `Creator` identifies the annotator.
 
 How to update place identifications:
 
