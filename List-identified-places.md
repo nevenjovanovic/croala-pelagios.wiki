@@ -8,6 +8,14 @@
 
 # Display index of places with occurrences, for corpus and individual documents
 
+The indices can be reached from the page with counts of places and occurrences (see above).
+
++ **URL**: [croala.ffzg.unizg.hr/basex/cp-loci-id/urn:cts:croala:nikolamodr01.croala1394919.croala-lat2loci](http://croala.ffzg.unizg.hr/basex/cp-loci-id/urn:cts:croala:nikolamodr01.croala1394919.croala-lat2loci) for the document `urn:cts:croala:nikolamodr01.croala1394919.croala-lat2loci`; try `cp-loci-id/corpus` for the whole corpus
++ **RESTXQ script** which produces the page: [scripts/restxq/restxq/pelagios-index-loci-id.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/restxq/restxq/pelagios-index-loci-id.xq)
++ **XQuery function** which reports counts: `cp:loci-id-index($urn)` in [scripts/repo/croalapelagios.xqm](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/repo/croalapelagios.xqm)
++ **XML DB** which holds the data: `cp-cite-loci` and `cp-loci`
++ **XML source** of the db: [csv/loci/cp-cite-loci.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/loci/cp-cite-loci.xml) and [csv/cpplaces.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/cpplaces.xml)
+
 
 
 # Consult the list of identified places (for annotators)
