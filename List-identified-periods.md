@@ -1,3 +1,7 @@
+# Display all periods with number of annotations mentioning them
+
+
+
 # List of identified periods
 
 The periods **already used in CroALa Pelagios** can be consulted here: [croala.ffzg.unizg.hr/basex/cp-aetates](http://croala.ffzg.unizg.hr/basex/cp-aetates).

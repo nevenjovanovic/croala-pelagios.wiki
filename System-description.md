@@ -1,4 +1,4 @@
-# Annotating system -- description of files
+# Annotating system: description of files
 
 ## Spreadsheets
 
@@ -192,10 +192,6 @@ How to update place identifications:
 
 
 ### Annotations of period identifications
-
-TBA
-
-### Annotations of fictional status
 
 TBA
 
