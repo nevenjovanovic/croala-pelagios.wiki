@@ -122,4 +122,4 @@ Theory, practice etc.
 
 See the [Links](links) page.
 
-We have also encountered some [interesting problems](interesting-problems).
+We have also encountered some [interesting problems](Interesting-problems).
