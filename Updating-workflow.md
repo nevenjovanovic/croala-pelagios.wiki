@@ -79,7 +79,7 @@ The current list of periods in our database can be consulted at the URL [croala.
 
 The CITE URN of an individual period can be accessed at the URL [croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:loci.aetas12214](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:loci.aetas12214) (for the CITE URN `urn:cite:croala:loci.aetas12214`).
 
-The database `cp-aetates` is currently built from several source files: [csv/aetates/cpperiods.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/aetates/cpperiods.xml), [csv/aetates/cpperiods-myth-2.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/aetates/cpperiods-myth-2.xml) and [csv/aetates/cpperiods-bibl-myth-2.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/aetates/cpperiods-bibl-myth-2.xml).
+The database `cp-aetates` is currently built from the XML source [csv/aetates/aetates-id-novae-2.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/aetates/aetates-id-novae-2.xml).
 
 The database is created by the BaseX XQuery script [scripts/bxs/create-cp-aetates.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-aetates.bxs).
 
@@ -88,13 +88,14 @@ The structure of the `cp-aetates` is:
 ```xml
 
 <list>
-  <record xml:id="aetas12214">
-    <label>Renaissance (Italy less Sicily, Sardinia, Tuscany, Umbria, 1350-1549)</label>
-    <citebody citeurn="urn:cite:croala:loci.aetas12214">12214</citebody>
-    <uri>http://n2t.net/ark:/99152/p0qhb66pk6z</uri>
-    <creator>http://orcid.org/0000-0002-9119-399X</creator>
-    <datecreated>2016-09-03</datecreated>
-  </record>
+<record xml:id="aetas67913">
+  <label>Early Modern Period (South-Eastern Europe, 1531-1805)</label>
+  <citebody citeurn="urn:cite:croala:loci.aetas67913">67913</citebody>
+  <description>South-Eastern Europe in the age of Habsburg-Ottoman imperial rivalry and relatively stable regional borders.</description>
+  <uri>http://croala.ffzg.unizg.hr/basex/aetates/urn:cite:croala:aetates.aetas67913</uri>
+  <creator>http://orcid.org/0000-0002-9119-399X</creator>
+  <datecreated>2016-12-09</datecreated>
+</record>
   (...)
 
 </list>
@@ -103,11 +104,25 @@ The structure of the `cp-aetates` is:
 
 The XML source files and the database are validated with [schemas/cpperiods.rng](https://github.com/nevenjovanovic/croala-pelagios/blob/master/schemas/cpperiods.rng) RNG schema file.
 
+### Updating procedure
+
+1. Pull XLSX from Google Drive, convert to CSV
+2. Git commit, push
+2. Format into XML
+3. Git commit, push
+4. Rebuild the cp-aetates database
+5. On server: git pull
+6. On server: rebuild the cp-aetates database
+
 ## Update collection of period annotations
 
 Annotations of periods to which individual mentions of place names belong are recorded in the database `cp-cite-aetates`. The database is built from the CSV files (synced from the annotators' Google Spreadsheets) ending in `-aetates-id.csv`. The `xlsx` files are pulled from our Google Drive and transformed into CSV with the Bash script [scripts/bash/convert-xlsx-aetates.sh](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bash/convert-xlsx-aetates.sh).
 
-The XML for the database is created with the script [scripts/xq/cp-db/update-cp-cite-aetates.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/update-cp-cite-aetates.xq). The database itself is created with the BaseX script [scripts/bxs/create-cp-aetates.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-aetates.bxs), which pulls the XML source files from the Github repository.
+In two intermediate steps, the CSV files are moved into the [csv/aetates](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/aetates) directory and the repository is updated.
+
+The XML for the database is created with the script [scripts/xq/cp-db/update-cp-cite-aetates.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/update-cp-cite-aetates.xq).
+
+The database itself is created with the BaseX script [scripts/bxs/create-cp-aetates.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-aetates.bxs), which pulls the XML source files from the Github repository.
 
 Both XML source and the database can be validated with the RNG schema file [schemas/cpciteaetatis-record.rng](https://github.com/nevenjovanovic/croala-pelagios/blob/master/schemas/cpciteaetatis-record.rng).
 
