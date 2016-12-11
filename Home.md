@@ -1,24 +1,24 @@
 # CroALa index locorum
-An index of place names in Croatian Latin texts
+An index of place names in Croatian Latin texts, produced as a set of XML databases searchable by XQueries. For current statistics of the system, see [live report](http://croala.ffzg.unizg.hr/basex/cp-locorum-numeri).
 
 ## Rationale and strategy
 
 The goal is to prepare a significant number of annotated index entries to the Croatian Latin texts collected in CroALa.
 
-A typical index entry consists of a name (with basic disambiguation information, if necessary), and a list of locations -- for example, "Roma, urbs: 123, 456, 789". Entries in our *index locorum* will be different in several aspects.
+A typical index entry consists of a name (with basic disambiguation information, if necessary), and a list of locations -- for example, "Roma, urbs: 123, 456, 789". Entries in our *index locorum* are different in several aspects.
 
-1. They will contain very precise disambiguation information
-2. The information will identify a reference in a text as a place name, as a historical (temporal) entity, as a literary entity (fictional, non-fictional, or ambiguous; a literal or a figurative reference), as a linguistic entity (for example, a noun in the ablative case)
-3. Source for all information will be consensus of the scholarly community, itself referenceable (citable)
-4. The scholars who connected the information and reviewed the annotation will themselves be clearly identified
-5. The annotation will be expressed in a machine-actionable format
-6. The annotation will be made accessible over the internet
+1. They contain very precise linguistic disambiguation information
+2. The information **qualifies** and **identifies** a reference in a text as a place name, as a historical (temporal) entity, as a linguistic entity (for example, a noun in the ablative case)
+3. Source for all information is consensus of the scholarly community or the team, itself referenceable (citable)
+4. The scholars who connected the information and reviewed the annotation are themselves be clearly identified (using [Orcid](http://orcid.org/))
+5. The annotation is expressed in a machine-actionable format (XML, CSV, eventually also RDF)
+6. The annotation is made accessible over the internet
 
 We consider the procedure outlined above an algorithm of a scholarly interpretation, of exactly the same kind that is usually articulated in commentaries or learned notes. Our interpretations are different in form, insofar as they are prepared not for the medium of print and for immediate human decoding by reading, but for the medium of the World Wide Web and for primary consumption (and transformation) by machines and their software. We hope that, eventually, these machinic "users" will be developed not by our team and with our goals and contexts in mind, but by other people, for purposes unanticipated by this project.
 
 ### Example of an annotation 1
 
-The annotations will be expressed as RDF. The following record (in Turtle notation) claims that a certain URN (`urn:cite:croala:loci.19`) is an annotation, coming first in its set, that its actual information can be found at the URN `urn:cite:croala:loci.ana.18`, and that it annotates a specific passage in a specific edition of a text: `urn:cts:croala:modr-n.oratio-riar.croala-loci:p2.s1.locus57`. At the same time, the annotation is part of a so-called analytic exemplar, described by the URN `urn:cts:croala:modr-n.oratio-riar.croala-loci.loc:1.18`. The actual word it annotates is the Latin word "Saona".
+The annotations will eventually be expressed as RDF. The following record (in Turtle notation) claims that a certain URN (`urn:cite:croala:loci.19`) is an annotation, coming first in its set, that its actual information can be found at the URN `urn:cite:croala:loci.ana.18`, and that it annotates a specific passage in a specific edition of a text: `urn:cts:croala:modr-n.oratio-riar.croala-loci:p2.s1.locus57`. At the same time, the annotation is part of a so-called analytic exemplar, described by the URN `urn:cts:croala:modr-n.oratio-riar.croala-loci.loc:1.18`. The actual word it annotates is the Latin word "Saona".
 
 ```ttl
 
@@ -85,11 +85,10 @@ General reports are described here:
 + [List identified periods](List-identified-periods)
 + [List identified lemmas](List-identified-lemmas)
 + [List identified morphological features](List-identified-morphology)
-+ List identified rhetorical features
 
 ### Updating procedures
 
-+ [Updating workflow](Updating-workflow)
++ [Updating workflow](Updating-workflow) (see also [System Description](System-description)).
 
 ## The team
 
@@ -110,7 +109,7 @@ For more details, see the [Annotating Workflow Guidelines](Annotating-workflow-g
 
 ## Publishing workflow
 
-Each annotation will be recorded first as a row in a table; the CSV file will be transformed to RDF using Python's [rdflib](https://pypi.python.org/pypi/rdflib), to be interconnected with other Pelagios gazetteers according to the [Pelagios Guidelines](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). We will also add a VoID description of the collection.
+Each annotation will be recorded first as a row in a table; the CSV file will be transformed to RDF using Python's [rdflib](https://pypi.python.org/pypi/rdflib), to be interconnected with other Pelagios gazetteers according to the [Pelagios Guidelines](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). We will then publish a VoID description of the collection.
 
 For more details, see the [Publishing Workflow Description](publishing-workflow-description) page.
 
