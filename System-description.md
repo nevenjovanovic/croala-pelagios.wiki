@@ -77,14 +77,35 @@ All indices can be consulted as sortable tables; they are populated from spreads
 ### Index of CITE URNs
 
 + **DB name**: `cp-cite-urns`
++ **XML source**: [csv/cp-citeurns.xml](https://github.com/nevenjovanovic/croala-pelagios/blob/master/csv/cp-citeurns.xml)
 + **Validate XML with**: [schemas/cpciteurns.rng](https://github.com/nevenjovanovic/croala-pelagios/raw/master/schemas/cpciteurns.rng)
-+ **Create on server with script**: [create-cite-dbs.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cite-dbs.bxs)
++ **Update with script**: [scripts/xq/cp-db/cp-createciteana.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/cp-createciteana.xq) (from data in collection `cp-cts-urns`)
++ **Export XML source with script**: [scripts/xq/cp-db/export-updated-cp-citeurns.xq](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/xq/cp-db/export-updated-cp-citeurns.xq)
++ **Create elsewhere with script**: [scripts/bxs/create-cp-cite-urns.bxs](https://github.com/nevenjovanovic/croala-pelagios/blob/master/scripts/bxs/create-cp-cite-urns.bxs)
 + **Structure**: top element `list`, contains elements `w`:
-  + **@n**: the CTS URN of node in the edition
-  + **@citeurn**: the CITE URN of annotation
-  + **@citeaex**: the CTS URN of the [analytical exemplar](http://cite-architecture.github.io/citemgr/specs/citeMgr/textAnalyzer/TextAnalyzer.html) of the edition (this one, or the `@aex` in the database above, is probably redundant)
-  + **text() node**: the word being commented on (for reasons of control)
+  + **attribute xml:id**: unique identifier of node
+  + **attribute citeurn**: unique CITE URN of annotation
+  + **n attribute**: the CTS URN of node in the edition
+  + **ana attribute**: qualification of "placeness" of the text segment
+  + **citeaex attribute**: the CTS URN of the [analytical exemplar](http://cite-architecture.github.io/citemgr/specs/citeMgr/textAnalyzer/TextAnalyzer.html) of the edition (this one, or the `@aex` in the database above, is probably redundant)
+  + **form node**: the word being commented on (for reasons of control)
+  + **context node**: context from the edition (to optimize speed)
 
+Example:
+
+```xml
+
+<list>
+  <w xml:id="ana2011" citeurn="urn:cite:croala:loci.ana2011" n="urn:cts:croala:crije02.croala292491.croala-lat2w:body.div1.div1.l40.w1" ana="estlocus0" citeaex="urn:cts:croala:crije02.croala292491.croala-lat2w-toponym:body.div1.div1.l40.w1">
+    <form>Indocilis</form>
+    <context>Indocilis partus, inscia uirgo maris.</context>
+  </w>
+
+(...)
+
+</list>
+
+```
 
 ### Index of places
 
