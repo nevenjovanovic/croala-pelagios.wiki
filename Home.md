@@ -45,7 +45,14 @@ University of Zagreb, Faculty of Humanities and Social Sciences, Department of C
 
 ## How to read and use
 
-Here are some [statistics on annotated segments](http://croala.ffzg.unizg.hr/basex/cp-locorum-numeri) in 
+Here are some [statistics on annotated segments](http://croala.ffzg.unizg.hr/basex/cp-locorum-numeri) in the pilot corpus of five texts.
+
+An example of a complete annotation: [croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:loci.ana973041](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:loci.ana973041). Part of the URL after `basex/cite/` is the CITE URN; by changing it, you may navigate to each individual annotation.
+
+Annotations, retrieved by a query, are structured as a table:
+
+![Colchon: example of a complete annotation](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cp-complete-annotation.png)
+
 
 ### Annotated aspects
 
