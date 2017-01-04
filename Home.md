@@ -24,7 +24,35 @@ We consider the procedure outlined above an algorithm of a scholarly interpretat
 
 
 ## Sources
-[Croatiae auctores Latini (CroALa)](http://croala.ffzg.unizg.hr), a digital collection
+
+We are annotating a test set of five Neo-Latin texts. They are taken from the Croatiae auctores Latini collection. A special edition of each text has been prepared: texts are segmented (tokenized) into individual words, each word of the edition is assigned a [CTS URN](http://cite-architecture.github.io/ctsurn/) reference.
+
+[Croatiae auctores Latini (CroALa)](http://croala.ffzg.unizg.hr) is published by the Faculty of Humanities and Social Sciences, University of Zagreb, from 2009. It is a peer-reviewed, freely available scholarly digital collection of Latin texts by Croatian and other authors connected with people and region of today's Croatia. The collection comprises works from the Middle Age until the Modern Period; the oldest text currently included is the epitaph of Queen Jelena, from 976, while the latest, a collection of Latin poems by Ivan Golub, first appeared in 1984. CroALa publishes both literary and non-literary texts, both prose and poetry, both short works and the longer ones, works of high literary value and trivial documents. Approximately 20,000 pages, 5 million words, and 450 documents make CroALa the largest extant collection of Croatian Latin.
+
+The XML versions of CroALa texts are freely available under a CC-BY license; they are published on Github, in a [TEI XML](https://doi.org/10.5281/zenodo.50692) and, additionally, in a [CTS-compatible TEI XML version](https://doi.org/10.5281/zenodo.159090).
+
+## The team
+
+University of Zagreb, Faculty of Humanities and Social Sciences, Department of Classical Philology:
+
+* [Neven Jovanović](https://orcid.org/0000-0002-9119-399X)
+* [Nina Čengić](https://orcid.org/0000-0002-0438-6049)
+* [Željka Salopek](https://orcid.org/0000-0003-1457-7081)
+* [Alexander Simrell](https://orcid.org/0000-0001-5515-6545)
+* Luka Špoljarić
+* [Anamarija Žugić](https://orcid.org/0000-0002-2135-6343)
+
+
+## How to read and use
+
+Here are some [statistics on annotated segments](http://croala.ffzg.unizg.hr/basex/cp-locorum-numeri) in 
+
+### Annotated aspects
+
+1. `estlocus`: "Placeness" of a word referring to a place (similar to the [structured indications of uncertainty](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CE.html#CECERT) in TEI XML)
+2. Unique identification of the place being referred to (space)
+3. Unique identification of the period to which the place belongs (time)
+4. Linguistic (lexical and morphological) properties of a word referring to a place (vocabulary and grammar)
 
 ## The system
 
@@ -41,16 +69,6 @@ General reports are described here:
 
 + [Updating workflow](Updating-workflow) (see also [System Description](System-description)).
 
-## The team
-
-University of Zagreb, Faculty of Humanities and Social Sciences, Department of Classical Philology:
-
-* [Neven Jovanović](https://orcid.org/0000-0002-9119-399X)
-* [Nina Čengić](https://orcid.org/0000-0002-0438-6049)
-* [Željka Salopek](https://orcid.org/0000-0003-1457-7081)
-* [Alexander Simrell](https://orcid.org/0000-0001-5515-6545)
-* Luka Špoljarić
-* [Anamarija Žugić](https://orcid.org/0000-0002-2135-6343)
 
 ## Annotating workflow
 
