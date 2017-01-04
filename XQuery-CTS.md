@@ -89,3 +89,62 @@ From the `tubero-commentarii` database, we export the XML file, and place it in 
 
 # Display context of a place name
 
+# RDF notes
+
+From an older version of the system.
+
+### Example of an annotation 1
+
+The annotations will eventually be expressed as RDF. The following record (in Turtle notation) claims that a certain URN (`urn:cite:croala:loci.19`) is an annotation, coming first in its set, that its actual information can be found at the URN `urn:cite:croala:loci.ana.18`, and that it annotates a specific passage in a specific edition of a text: `urn:cts:croala:modr-n.oratio-riar.croala-loci:p2.s1.locus57`. At the same time, the annotation is part of a so-called analytic exemplar, described by the URN `urn:cts:croala:modr-n.oratio-riar.croala-loci.loc:1.18`. The actual word it annotates is the Latin word "Saona".
+
+```ttl
+
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix olo:     <http://purl.org/ontology/olo/core#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+
+<urn:cite:croala:loci.19> a oa:Annotation ;
+	olo:index 1 ;
+    oa:hasBody <urn:cite:croala:loci.ana.18> ;
+    oa:hasTarget <urn:cts:croala:modr-n.oratio-riar.croala-loci:p2.s1.locus57> ;
+    owl:sameAs <urn:cts:croala:modr-n.oratio-riar.croala-loci.loc:1.18> ;
+    rdfs:label "Saona"@la .
+
+```
+
+Note that here we are relying on existing ontologies: beside the [RDF Schema](https://www.w3.org/TR/rdf-schema/), they are the [Open Annotation](http://www.w3.org/TR/annotation-vocab/), the [Ordered List Ontology](http://purl.org/ontology/olo/core#), and the [Web Ontology Language](http://www.w3.org/TR/owl2-overview/).
+
+### Example of an annotation 2 (CITE object)
+
+The first annotation, shown above, serves as a bridge from a text passage in the edition to the analytical annotation (or comment) itself. A sample annotation is shown below. It says that it is an annotation whose purpose it is to identify (a place name usage); that it refers to the main annotation URN `urn:cite:croala:loci.2`; that it has three textual bodies. The first one identifies the commented word as a place name which refers to a place (this place has its own URN at the [Pleiades Project](http://pleiades.stoa.org/)); our mention of the place is located in time -- it is a reference to a specific place at a specific time -- using the [PeriodO](http://perio.do/) URN for the Rinascimento / Renaissance. Our place name is at the same time a topic -- the text says something about the place -- and the context allows the annotator to claim that this topic (a "propositional object" in the ECRM ontology) is a non-fiction subject. The place name is also a word, a "linguistic object"; as a word, it can be classified as a proper noun in the genitive case (the linguistic ontology used here is the General Ontology for Linguistic Description, [GOLD](http://linguistics-ontology.org/)). At the end of the annotation, its provenance is recorded by saying that it was created by a person with the ORCID identifier `0000-0002-9119-399X`, at the date and time `02/08/2016 01:16:42`. And just for our convenience, we add a label to make it clear that we are annotating the Latin word `Italia`.
+
+```ttl
+
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ecrm: <http://erlangen-crm.org/current/> .
+@prefix lawd: <http://lawd.info/ontology/1.0/> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix pleiades: <http://pleiades.stoa.org/places/vocab#> .
+@prefix saws: <http://purl.org/saws/ontology> .
+
+<urn:cite:croala:loci.ana.1> a oa:Annotation ;
+	oa:motivatedBy oa:identifying ;
+	oa:hasTarget <urn:cite:croala:loci.2> ;
+	oa:hasBody [
+	a lawd:PlaceName ;
+	saws:refersTo <http://pleiades.stoa.org/places/1052> ;
+	pleiades:during <http://n2t.net/ark:/99152/p0qhb66pk6z> ] ;
+	oa:hasBody [
+	a ecrm:E89_Propositional_Object ;
+	a <http://live.dbpedia.org/ontology/nonFictionSubject> ] ;
+	oa:hasBody [
+	a ecrm:E33_Linguistic_Object ;
+	a <http://purl.org/linguistics/gold/ProperNoun> ;
+	a <http://purl.org/linguistics/gold/GenitiveCase> ] ;
+	dcterms:creator <http://orcid.org/0000-0002-9119-399X> ;
+	dcterms:created "02/08/2016 01:16:42" ;
+    rdfs:label "Italia"@la .
+
+```
