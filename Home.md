@@ -49,7 +49,7 @@ Here are some [statistics on annotated segments](http://croala.ffzg.unizg.hr/bas
 
 An example of a complete annotation: [croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:loci.ana973041](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:loci.ana973041). Part of the URL after `basex/cite/` is the CITE URN; by changing it, you may navigate to each individual annotation.
 
-Annotations, retrieved by a query, are structured as a table:
+Annotations, retrieved by a query, are structured as a table. The first column shows the annotation URN (CITE URN), the second URN of the annotated segment (CITE URN), the third shows the actual word that is being annotated, the fourth displays the number of existing annotations, and the fifthe lists their contents: certainty level, lemma, morphology, the identified place (with URL to the linked data source), identified period (with URL to the linked data source, if possible).
 
 ![Colchon: example of a complete annotation](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cp-complete-annotation.png)
 
@@ -57,6 +57,11 @@ Annotations, retrieved by a query, are structured as a table:
 ### Annotated aspects
 
 1. `estlocus`: "Placeness" of a word referring to a place (similar to the [structured indications of uncertainty](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CE.html#CECERT) in TEI XML)
+  1. A list of segments annotated as [estlocus1](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus1) in the whole corpus
+  2. A list of segments annotated as [estlocus2](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus2) in the whole corpus
+  3. A list of segments annotated as [estlocus3](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus3) in the whole corpus
+  4. A list of segments annotated as [estlocus4](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus4) in the whole corpus
+  5. A list of segments annotated as [estlocus0](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus0) (not a place reference) in the whole corpus
 2. Unique identification of the place being referred to (space)
 3. Unique identification of the period to which the place belongs (time)
 4. Linguistic (lexical and morphological) properties of a word referring to a place (vocabulary and grammar)
