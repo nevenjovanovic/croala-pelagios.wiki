@@ -31,6 +31,15 @@ We are annotating a test set of five Neo-Latin texts. They are taken from the Cr
 
 The XML versions of CroALa texts are freely available under a CC-BY license; they are published on Github, in a [TEI XML](https://doi.org/10.5281/zenodo.50692) and, additionally, in a [CTS-compatible TEI XML version](https://doi.org/10.5281/zenodo.159090).
 
+### The texts
+
+The texts for the pilot project were chosen to demonstrate variety in genres and approaches to places.
+
++ History: Ludovik Crijević Tubero, [Commentarii de temporibus suis](http://croala.ffzg.unizg.hr/basex/cp-loci-id/urn:cts:croala:crije01.croala789994.croala-lat2w), Dubrovnik, c. 1525
++ Epic: Jakov Bunić, [De raptu Cerberi](http://croala.ffzg.unizg.hr/basex/cp-loci-id/urn:cts:croala:bunic02.croala1761880.croala-lat2w), Dubrovnik, c. 1490
++ Oratory: Nikola Modruški, [Funerary oration for Cardinal Pietro Riario](http://croala.ffzg.unizg.hr/basex/cp-loci-id/urn:cts:croala:nikolamodr01.croala1394919.croala-lat2loci), Rome, 1474
++ Poetry: Marko Marulić, [Carmina](http://croala.ffzg.unizg.hr/basex/cp-loci-id/urn:cts:croala:marul01.croala754085.croala-lat2w), Split, c. 1500 and Ilija Crijević, [Carmina](http://croala.ffzg.unizg.hr/basex/cp-loci-id/urn:cts:croala:crije02.croala292491.croala-lat2w), Dubrovnik, c. 1500
+
 ## The team
 
 University of Zagreb, Faculty of Humanities and Social Sciences, Department of Classical Philology:
