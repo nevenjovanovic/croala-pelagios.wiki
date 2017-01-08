@@ -40,30 +40,32 @@ The texts for the pilot project were chosen to demonstrate variety in genres and
 + Oratory: Nikola Modruški, [Funerary oration for Cardinal Pietro Riario](http://croala.ffzg.unizg.hr/basex/cp-loci-id/urn:cts:croala:nikolamodr01.croala1394919.croala-lat2loci), Rome, 1474
 + Poetry: Marko Marulić, [Carmina](http://croala.ffzg.unizg.hr/basex/cp-loci-id/urn:cts:croala:marul01.croala754085.croala-lat2w), Split, c. 1500 and Ilija Crijević, [Carmina](http://croala.ffzg.unizg.hr/basex/cp-loci-id/urn:cts:croala:crije02.croala292491.croala-lat2w), Dubrovnik, c. 1500
 
-## The team
 
-University of Zagreb, Faculty of Humanities and Social Sciences, Department of Classical Philology:
+# How to read and use
 
-* [Neven Jovanović](https://orcid.org/0000-0002-9119-399X)
-* [Nina Čengić](https://orcid.org/0000-0002-0438-6049)
-* [Željka Salopek](https://orcid.org/0000-0003-1457-7081)
-* [Alexander Simrell](https://orcid.org/0000-0001-5515-6545)
-* Luka Špoljarić
-* [Anamarija Žugić](https://orcid.org/0000-0002-2135-6343)
+Here are some introductory [statistics on annotated segments](http://croala.ffzg.unizg.hr/basex/cp-locorum-numeri) in the pilot corpus of five texts.
 
+A complete annotation looks like this: [croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:loci.ana973041](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:loci.ana973041). Part of the URL after `basex/cite/` is the CITE URN; by changing it, you may navigate to each individual annotation.
 
-## How to read and use
+Annotations, retrieved by a query, are structured as a table.
 
-Here are some [statistics on annotated segments](http://croala.ffzg.unizg.hr/basex/cp-locorum-numeri) in the pilot corpus of five texts.
++ The first column shows the annotation URN (CITE URN)
++ The second displays the URN of the annotated segment (CTS URN, which is linked to basic information on the context)
++ In the third column there is the actual word that is being annotated
++ The fourth column displays the number of existing annotations
++ The fifth lists the contents of the annotations:
+  + certainty level
+  + lemma
+  + morphology
+  + the identified place
+  + the identified period
 
-An example of a complete annotation: [croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:loci.ana973041](http://croala.ffzg.unizg.hr/basex/cite/urn:cite:croala:loci.ana973041). Part of the URL after `basex/cite/` is the CITE URN; by changing it, you may navigate to each individual annotation.
-
-Annotations, retrieved by a query, are structured as a table. The first column shows the annotation URN (CITE URN), the second URN of the annotated segment (CITE URN), the third shows the actual word that is being annotated, the fourth displays the number of existing annotations, and the fifthe lists their contents: certainty level, lemma, morphology, the identified place (with URL to the linked data source), identified period (with URL to the linked data source, if possible).
+Everywhere the URL links lead to relevant linked data source, if possible.
 
 ![Colchon: example of a complete annotation](https://github.com/nevenjovanovic/croala-pelagios/raw/master/img/cp-complete-annotation.png)
 
 
-### Annotated aspects
+## The annotated aspects
 
 1. `estlocus`: "Placeness" of a word referring to a place (similar to the [structured indications of uncertainty](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CE.html#CECERT) in TEI XML)
   1. A list of segments annotated as [estlocus1](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus1) in the whole corpus
@@ -75,25 +77,31 @@ Annotations, retrieved by a query, are structured as a table. The first column s
 3. Unique identification of the period to which the place belongs (time)
 4. Linguistic (lexical and morphological) properties of a word referring to a place (vocabulary and grammar)
 
-## The system
+## General overviews
 
-Spreadsheets and helper indices that we are using for annotation are described on the page [System Description](System-description).
+Sets of annotations can also be approached "from above", from overviews of items in general categories.
 
-General reports are described here:
+Such general reports are described here:
 
 + [List identified places](List-identified-places)
 + [List identified periods](List-identified-periods)
 + [List identified lemmas](List-identified-lemmas)
 + [List identified morphological features](List-identified-morphology)
 
-### Updating procedures
+# The system
+
+Spreadsheets and helper indices that we are using for annotation are described on the page [System Description](System-description).
+
+
+
+## Updating procedures
 
 + [Updating workflow](Updating-workflow) (see also [System Description](System-description)).
 
 
 ## Annotating workflow
 
-The annotators will work in spreadsheets from which sheets will be exported as CSV files.
+The annotators work in spreadsheets from which sheets will be exported as CSV files.
 
 For more details, see the [Annotating Workflow Guidelines](Annotating-workflow-guidelines) page.
 
@@ -105,10 +113,23 @@ For more details, see the [Publishing Workflow Description](publishing-workflow-
 
 The scripts we are using are described in [scripts](Scripts).
 
-## Useful links
+# Useful links
 
 Theory, practice etc.
 
 See the [Links](links) page.
 
 We have also encountered some [interesting problems](Interesting-problems).
+
+# The team
+
+University of Zagreb, Faculty of Humanities and Social Sciences, Department of Classical Philology:
+
+* [Neven Jovanović](https://orcid.org/0000-0002-9119-399X)
+* [Nina Čengić](https://orcid.org/0000-0002-0438-6049)
+* [Željka Salopek](https://orcid.org/0000-0003-1457-7081)
+* [Alexander Simrell](https://orcid.org/0000-0001-5515-6545)
+* Luka Špoljarić
+* [Anamarija Žugić](https://orcid.org/0000-0002-2135-6343)
+
+
