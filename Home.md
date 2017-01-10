@@ -73,8 +73,21 @@ Everywhere the URL links lead to relevant linked data source, if possible.
   3. A list of segments annotated as [estlocus3](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus3) in the whole corpus
   4. A list of segments annotated as [estlocus4](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus4) in the whole corpus
   5. A list of segments annotated as [estlocus0](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus0) (not a place reference) in the whole corpus
+
+For more on this issue in detail, click [here](https://github.com/nevenjovanovic/croala-pelagios/wiki/Place-qualifiers).
+
 2. Unique identification of the place being referred to (space)
+
+Once he have decided that a word we had isolated is one of four types of place names, we were able to venture on into seeing what kind of place it denominated. A real, physical place is what comes naturally to one's mind: river Padus, Mt. Ida, Pierian Mountains or regions of Attica, Aonia and Lykia, to mention some of them. Of course, there is the eternal Rome and a beautiful town of Split in Dalmatia. In these cases, we were able to link names of places to particular locations using the Pleiades tools. For example:
+        [Padus](https://pleiades.stoa.org/places/393469)
+        [Split](https://pleiades.stoa.org/places/197524)
+
+So far so good. But what about Orcus or Phlegethon? They are places, too, despite the fact that we cannot pinpoint their physical location. Or what to do when Olympus does not name a mountain in Greece, but starry sky above us? This class of place names had led us to consider the notion of imaginary place, and indeed, imaginary places make the second largest group of places in our corpus. It is only logical that we could not have turned to Pleiades to annotate these place names. We did two things instead: first, we searched through the Wikidata and used its data, when available. Second, we have created our own place name database with URIs and brief descriptions of each of these places.
+       Olympus [sky (celestial dome)](https://www.wikidata.org/wiki/Q527)
+
 3. Unique identification of the period to which the place belongs (time)
+
+ 
 4. Linguistic (lexical and morphological) properties of a word referring to a place (vocabulary and grammar)
 
 ## General overviews
@@ -113,13 +126,15 @@ For more details, see the [Publishing Workflow Description](publishing-workflow-
 
 The scripts we are using are described in [scripts](Scripts).
 
+# Interesting problems
+
+We have also encountered some [interesting problems](Interesting-problems).
+
 # Useful links
 
 Theory, practice etc.
 
 See the [Links](links) page.
-
-We have also encountered some [interesting problems](Interesting-problems).
 
 # The team
 
