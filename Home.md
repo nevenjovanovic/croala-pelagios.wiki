@@ -84,12 +84,15 @@ Once he have decided that a word we had isolated is one of four types of place n
 
         [Split](https://pleiades.stoa.org/places/197524)
 
-So far so good. But what about Orcus or Phlegethon? They are places, too, despite the fact that we cannot pinpoint their physical location. Or what to do when Olympus does not name a mountain in Greece, but starry sky above us? This class of place names had led us to consider the notion of imaginary place, and indeed, imaginary places make the second largest group of places in our corpus. It is only logical that we could not have turned to Pleiades to annotate these place names. We did two things instead: first, we searched through the Wikidata and used its data, when available. Second, we have created our own place name database with URIs and brief descriptions of each of these places. For example:
+So far so good. But what about Orcus or Phlegethon? They are places, too, despite the fact that we cannot pinpoint their physical location. Or what to do when Olympus does not name a mountain in Greece, but starry sky above us? This class of place names had led us to consider the notion of imaginary place, and indeed, imaginary places make the second largest group of places in our corpus. It is only logical that we could not have turned to [Pleiades](https://pleiades.stoa.org/) to annotate these place names. We did two things instead: first, we searched through the [Wikidata](https://www.wikidata.org/w/index.php?title=Wikidata:Main_Page&oldid=400496920) and used its data, when available. Second, we have created our own place name [database](http://croala.ffzg.unizg.hr/basex/citelocus/P)with URIs and brief descriptions of each of these places. For example:
 
        Olympus [sky (celestial dome)](https://www.wikidata.org/wiki/Q527)
 
 3. Unique identification of the period to which the place belongs (time)
 
+The fact that the places we have identified come from the texts created in the Renaissance highlights one very important feature in our analysis: relations between place and time. Poet Marulic mentions a number of places linked to particular persons that we can identify in time. Thus, we know that when Marulic mentions the island of Pharus, it is not a rather general physical location of an island in the Central Adriatic sea. On the contrary, it is a very specific place, carrying with it very particular Renaissance features. The same can be said about a number of other places: Rome is neither just a town in Italy or the capital city of the classical ages. With more or less precision we were able to specify particular time frame for each of our physical place. To do that, we have used the Periodo tool
+
+Therefore, in a scholarly interpretation, a place is defined by its placesness, its physical location AND the time which authors refer to.
  
 4. Linguistic (lexical and morphological) properties of a word referring to a place (vocabulary and grammar)
 
