@@ -75,6 +75,7 @@ Everywhere the URL links lead to relevant linked data source, if possible.
   5. A list of segments annotated as [estlocus0](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus0) (not a place reference) in the whole corpus
 
 For more on this issue in detail, click [here](https://github.com/nevenjovanovic/croala-pelagios/wiki/Place-qualifiers).
+
 2. Unique identification of the place being referred to (space)
 
 Once we decide that a word we have isolated belongs to one of four types of places, we will be able to venture on into seeing what kind of place it denominated. A real, physical place is what comes naturally to one's mind: river Padus, Mt. Ida, Pierian Mountains or regions of Attica, Aonia and Lykia, to mention some of them. Of course, there is the eternal Rome or Split in Dalmatia. In these cases, we are able to link names of places to particular locations using the [Pleiades](https://pleiades.stoa.org/) tools. For example:
