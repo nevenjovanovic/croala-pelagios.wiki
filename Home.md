@@ -67,7 +67,7 @@ Everywhere the URL links lead to relevant linked data source, if possible.
 
 ## The annotated aspects
 
-1. `estlocus`: "Placeness" of a word referring to a place (similar to the [structured indications of uncertainty](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CE.html#CECERT) in TEI XML)
+I. `estlocus`: "Placeness" of a word referring to a place (similar to the [structured indications of uncertainty](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/CE.html#CECERT) in TEI XML)
   1. A list of segments annotated as [estlocus1](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus1) in the whole corpus
   2. A list of segments annotated as [estlocus2](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus2) in the whole corpus
   3. A list of segments annotated as [estlocus3](http://croala.ffzg.unizg.hr/basex/cp-loci/corpus/estlocus3) in the whole corpus
@@ -76,7 +76,7 @@ Everywhere the URL links lead to relevant linked data source, if possible.
 
 For more on this issue in detail, click [here](https://github.com/nevenjovanovic/croala-pelagios/wiki/Place-qualifiers).
 
-2. Unique identification of the place being referred to (space)
+II. Unique identification of the place being referred to (space)
 
 Once we decide that a word we have isolated belongs to one of four types of places, we will be able to venture on into seeing what kind of place it denominated. A real, physical place is what comes naturally to one's mind: river Padus, Mt. Ida, Pierian Mountains or regions of Attica, Aonia and Lykia, to mention some of them. Of course, there is the eternal Rome or Split in Dalmatia. In these cases, we are able to link names of places to particular locations using the [Pleiades](https://pleiades.stoa.org/) tools. For example:
 
@@ -88,7 +88,7 @@ So far so good. But what about Orcus or Phlegethon? They are places, too, despit
 
        Olympus [sky (celestial dome)](https://www.wikidata.org/wiki/Q527)
 
-3. Unique identification of the period to which the place belongs (time)
+III. Unique identification of the period to which the place belongs (time)
 
 The fact that the places we have to identify and annotate come from the texts created in the Renaissance highlights one very important feature in our analysis: the relation between place and time. Poet Marulic mentions a number of places linked to particular persons that we can identify in time. Thus, we know that when Marulic mentions the island of Pharus, it is not a rather general physical location of an island in the Central Adriatic sea. On the contrary, it is a very specific place, carrying with it very particular features of the age of Renaissance. The same can be said about a number of other places: Rome is neither just a town in Italy or the capital city of the classical ages. With more or less precision we are able to specify particular time frame for each of our physical place. To do that, we have used the [PeriodO](https://test.perio.do) tool. Where PeriodO cannot help us with particular temporal data, we also build our own time [database](http://croala.ffzg.unizg.hr/basex/aetates).
 
@@ -96,7 +96,7 @@ But...many of our place names pertain to places from Greek and Roman mythology. 
 
 A place, in our view, is determined by its _placenes_, its physical location AND time.
  
-4. Linguistic (lexical and morphological) properties of a word referring to a place (vocabulary and grammar)
+IV. Linguistic (lexical and morphological) properties of a word referring to a place (vocabulary and grammar)
 
 A look at our morphological annotations shows that here we decided to go for more detail. Instead of only annotating a place name as _nomen_, we opted to specify if the word was a proper noun or adjective, if it was in singular or plural and to determine its case. Our choice of this particular annotation helps us later to be very specific in dealing with category [estlocus2](https://github.com/nevenjovanovic/croala-pelagios/wiki/Place-qualifiers).
 
