@@ -111,6 +111,8 @@ Such general reports are described here:
 + [List identified lemmas](List-identified-lemmas)
 + [List identified morphological features](List-identified-morphology)
 
+Another approach is through [text visualizations](Text-visualizations): which segments (words) of the text are annotated? Are they grouped or dispersed?
+
 # The system
 
 Spreadsheets and helper indices that we are using for annotation are described on the page [System Description](System-description).
