@@ -111,6 +111,8 @@ Such general reports are described here:
 + [List identified lemmas](List-identified-lemmas)
 + [List identified morphological features](List-identified-morphology)
 
+We are preparing some [exploratory data analysis](https://en.wikipedia.org/wiki/Exploratory_data_analysis) too. The first step is to learn how many occurrences of each category we have annotated. For the "placeness certainty level" this can be seen here: [placeness certainty by document](http://croala.ffzg.unizg.hr/basex/cp-eda/estlocus).
+
 Another approach is through [text visualizations](Text-visualizations): which segments (words) of the text are annotated? Are they grouped or dispersed?
 
 # The system
